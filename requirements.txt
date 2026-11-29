@@ -1,4 +1,4 @@
--e git+https://github.com/Econforge/dolo.git#egg=dolo
+dolo>=0.4.9.18,<0.5
 tqdm
 altair
 jupyterlab>=1.0
