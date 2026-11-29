@@ -1,0 +1,34 @@
+{
+ "route": "R1",
+ "task": "fixed",
+ "cell": "riskiest",
+ "rule_points": 100,
+ "population_points": 100,
+ "model_file": "riskiest-100-fixed.yaml",
+ "source_model_file": "riskiest-rule100.yaml",
+ "seconds_import": 11.41341519355774,
+ "start": "time_iteration",
+ "seconds_starting_rule": 59.086987257003784,
+ "starting_rule_finite": true,
+ "seconds_equilibrium": 9.973435640335083,
+ "residual_mean_assets_minus_K": 0.564838920763064,
+ "iti_iterations": 6,
+ "iti_residual": 9.522238997305976e-09,
+ "iti_converged": true,
+ "distribution": {
+  "total_mass": 0.9999999999999997,
+  "most_negative_mass": 1.0978771524733742e-39,
+  "gini": 0.41671142461836097,
+  "share_of_richest_1pc": 0.04124506043605336,
+  "share_choosing_i_at_or_below": {
+   "1e-12": 0.002753802452385193,
+   "1e-10": 0.002753802452385193,
+   "1e-08": 0.002753802452385193,
+   "1e-06": 0.002753802452385193
+  },
+  "mass_at_bottom_node": 0.026923831310271085,
+  "mass_at_top_node": 2.730371556810082e-16
+ },
+ "seconds_total": 85.72630000114441,
+ "peak_memory_gb": 0.3108100891113281
+}

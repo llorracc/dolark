@@ -1,0 +1,98 @@
+# The Aiyagari (1994) economy for dolo and DolARK.
+#
+# The first document is the household's problem, the second the economy that closes it. The notebook
+# AiyagariDolARK.ipynb reads this file, puts in each Table II cell's income chain and parameters, and
+# solves the economy; see the notebook for what each part means.
+#
+# What changed in version 2.0, each of which moved Table II (the notebook says by how much):
+#   - the Euler equation is the CRRA one, 1 - β(1+r') (c'/c)^(-θ). Until then it was written
+#     1 - (β(1+r'))^(1/θ) c/c', which is the same equation only when θ = 1;
+#   - the income process is Aiyagari's own seven-state Tauchen chain, written out below for the baseline
+#     (σ = 0.2, ρ = 0.6). Until then it was a VAR1, which dolo turns into a three-state Rouwenhorst chain;
+#   - the household's rule is solved on a grid that is dense near the borrowing limit, with linear
+#     interpolation, where it was 75 evenly spaced points up to 300 with cubic interpolation. The
+#     population is no longer computed on this grid at all: the notebook computes it on a grid of its
+#     own, with the code that computes HARK's.
+
+name: Consumption Savings
+
+symbols:
+    states: [a]
+    exogenous: [r, w, e]
+    parameters: [β, B, θ, a_max]
+    controls: [i]
+
+definitions: |
+    c[t] = (1+r[t])*a[t] + w[t]*exp(e[t]) - i[t]
+
+equations:
+    arbitrage: |
+        1 - β*(1+r[t+1])*(c[t+1]/c[t])^(-θ) ⟂ -B <= i[t] <= (1+r[t])*a[t]+w[t]*exp(e[t])
+    transition: |
+        a[t] = i[t-1]
+
+calibration:
+    β: 0.96
+    B: 1e-10
+    a_max: 150.0
+    a: 0
+    i: 0  # the rule time iteration starts from: save nothing, so consumption is positive everywhere
+    K: 6
+    α: 0.36
+    θ: 5
+    L: 1.1154924224011558
+    δ: 0.08
+    r: α*(L/K[t])^(1-α) - δ
+    w: (1-α)*(K[t]/L)^(α)
+
+domain:
+    a: [-B, a_max]
+
+exogenous:
+    r, w: !ConstantProcess
+        μ: [r, w]
+
+    # Aiyagari's income process at the baseline: log labor endowment in each state, and the
+    # probability of each state next year from each state this year (Tauchen's method, 7 states,
+    # the outermost 3 unconditional standard deviations out)
+    e: !MarkovChain
+        values: [[-1.2000000000000002], [-0.8], [-0.4], [0.0], [0.40000000000000013], [0.8000000000000003], [1.2000000000000002]]
+        transitions: [
+            [0.6768224022302556, 0.32022490200344783, 0.0029524715371410807, 2.242290497722621e-07, 1.0580425424677742e-13, 2.831864935998958e-22, 4.147655768732339e-33],
+            [0.05414682794950455, 0.7002046099425489, 0.24421859300371446, 0.0014299032891926797, 6.581502089901878e-08, 1.8558175714557982e-14, 2.955355408077476e-23],
+            [0.00012096639543035526, 0.08421334304847719, 0.7362680116126217, 0.1787381946371811, 0.0006594659500304169, 1.835625618173964e-08, 3.1086244689504383e-15],
+            [4.864314839814199e-09, 0.0002895267442948324, 0.12538502279650168, 0.7486508911897773, 0.12538502279650168, 0.0002895267442948324, 4.864314839814199e-09],
+            [3.1086244689504383e-15, 1.835625618173964e-08, 0.0006594659500304157, 0.17873819463718096, 0.7362680116126219, 0.08421334304847719, 0.00012096639543035526],
+            [2.955355408077477e-23, 1.8558175714557985e-14, 6.581502089901831e-08, 0.0014299032891925815, 0.2442185930037143, 0.7002046099425492, 0.05414682794950457],
+            [4.147655768732458e-33, 2.831864935998978e-22, 1.0580425424677742e-13, 2.242290497722621e-07, 0.0029524715371410837, 0.3202249020034482, 0.6768224022302551]]
+
+options:
+    # end-of-period assets where the rule is computed: 200 points, -B + (a_max + B) (k/199)^2
+    grid: !Cartesian
+        orders: [200]
+
+---
+
+name: Aiyagari
+
+symbols:
+    exogenous: [z]
+    aggregate: [K]
+    parameters: [α, δ, L]
+
+calibration:
+    α: 0.36
+    δ: 0.08
+    L: 1.1154924224011558
+    K: 6
+    z: 0
+
+exogenous: !ConstantProcess
+    μ: [z]
+
+projection: |
+    r[t] = α*(L/K[t])^(1-α) - δ
+    w[t] = (1-α)*(K[t]/L)^(α)
+
+equilibrium: |
+    K[t] = a[t]

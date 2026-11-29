@@ -1,0 +1,1175 @@
+============================= test session starts ==============================
+platform linux -- Python 3.9.23, pytest-7.4.4, pluggy-1.6.0 -- /tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/bin/python
+rootdir: /home/econ-ark/GitHub/llorracc/dolark
+plugins: anyio-4.12.1
+collecting ... collected 4 items
+
+dolark/tests/test_import.py::test_import PASSED                          [ 25%]
+dolark/tests/test_steady_state.py::test_steady_state_non_ex_ante_ha PASSED [ 50%]
+dolark/tests/test_steady_state.py::test_steady_state_ex_ante PASSED      [ 75%]
+dolark/tests/test_steady_state.py::test_with_agg_states PASSED           [100%]
+
+=============================== warnings summary ===============================
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64
+  [33mPyparsingDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64
+      'oneOf' deprecated - use 'one_of'
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+  [33mPyparsingDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+      'parseString' deprecated - use 'parse_string'
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+  [33mPyparsingDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+      'resetCache' deprecated - use 'reset_cache'
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_mathtext.py:45
+  [33mPyparsingDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/matplotlib/_mathtext.py:45
+      'enablePackrat' deprecated - use 'enable_packrat'
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/dolo/misc/dprint.py:38
+  [33mDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/dolo/misc/dprint.py:38
+      invalid escape sequence \(
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:239
+  [33mDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:239
+      invalid escape sequence \{
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:322
+  [33mDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:322
+      invalid escape sequence \l
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:866
+  [33mDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:866
+      invalid escape sequence \;
+
+../../../../../tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:875
+  [33mDeprecationWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/interpolation/smolyak/grid.py:875
+      invalid escape sequence \;
+
+dolark/tests/test_steady_state.py::test_steady_state_non_ex_ante_ha
+dolark/tests/test_steady_state.py::test_steady_state_non_ex_ante_ha
+  [33mUserWarning[0m:/tmp/claude-1000/-home-econ-ark-GitHub-llorracc-dolark/994f4d6b-2830-43c5-85e7-a6835378a216/scratchpad/venv-tests/lib/python3.9/site-packages/dolo/numeric/optimize/newton.py:157
+      Did not converge
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+_______________________ test_steady_state_non_ex_ante_ha _______________________
+----------------------------- Captured stdout call -----------------------------
+Computing Initial Rule... ------------------------------------------------------------------------------------------------------
+| Start Improved Time Iterations.                                                                    |
+------------------------------------------------------------------------------------------------------
+| N    | f_x       | d_x       | Time_residuals | Time_inversion | Time_search | Lambda_0  | N_invert | N_search |
+------------------------------------------------------------------------------------------------------
+|    0 | 1.819e+02 | 4.005e+00 | 3.179e+00 | 3.612e-01 | 8.568e-02 | 3.668e-01 |       18 |        0 |
+|    1 | 9.435e+01 | 9.512e+00 | 4.086e-01 | 1.442e-02 | 8.498e-02 | 5.142e-01 |       24 |        0 |
+|    2 | 4.621e+01 | 1.478e+01 | 4.096e-01 | 1.554e-02 | 9.277e-02 | 6.173e-01 |       32 |        0 |
+|    3 | 2.232e+01 | 2.483e+01 | 4.003e-01 | 3.006e-02 | 8.553e-02 | 7.625e-01 |       58 |        0 |
+|    4 | 1.201e+01 | 4.019e+01 | 4.063e-01 | 5.085e-02 | 9.307e-02 | 8.783e-01 |      112 |        0 |
+|    5 | 6.479e+00 | 5.706e+01 | 4.142e-01 | 6.652e-02 | 8.701e-02 | 9.239e-01 |      182 |        0 |
+|    6 | 3.300e+00 | 6.484e+01 | 3.973e-01 | 9.395e-02 | 8.511e-02 | 9.494e-01 |      260 |        0 |
+|    7 | 1.511e+00 | 5.928e+01 | 4.166e-01 | 1.139e-01 | 8.913e-02 | 9.620e-01 |      331 |        0 |
+|    8 | 5.577e-01 | 3.424e+01 | 4.170e-01 | 1.438e-01 | 8.952e-02 | 9.701e-01 |      405 |        0 |
+|    9 | 1.265e-01 | 9.720e+00 | 4.205e-01 | 1.563e-01 | 8.489e-02 | 9.743e-01 |      457 |        0 |
+|   10 | 1.479e-02 | 1.926e+00 | 4.103e-01 | 1.769e-01 | 8.880e-02 | 9.730e-01 |      472 |        0 |
+|   11 | 2.016e-03 | 4.836e-01 | 4.147e-01 | 1.542e-01 | 9.099e-02 | 9.665e-01 |      446 |        0 |
+|   12 | 2.587e-04 | 6.123e-02 | 4.099e-01 | 1.291e-01 | 8.801e-02 | 9.599e-01 |      355 |        0 |
+|   13 | 8.060e-06 | 1.346e-03 | 4.205e-01 | 7.518e-02 | 8.823e-02 | 9.538e-01 |      205 |        0 |
+|   14 | 1.109e-08 | 9.582e-07 | 4.150e-01 | 1.443e-02 | 8.686e-02 | 9.408e-01 |       30 |        0 |
+|   15 | 1.494e-09 | 1.749e-08 | 4.136e-01 | 5.904e-03 | 9.108e-02 | 9.420e-01 |        0 |        0 |
+------------------------------------------------------------------------------------------------------
+| Elapsed: 15.36 seconds.                                                                            |
+------------------------------------------------------------------------------------------------------
+
+[32mdone[0m
+Computing Steady State...[32mdone[0m
+Computing Initial Rule... ------------------------------------------------------------------------------------------------------
+| Start Improved Time Iterations.                                                                    |
+------------------------------------------------------------------------------------------------------
+| N    | f_x       | d_x       | Time_residuals | Time_inversion | Time_search | Lambda_0  | N_invert | N_search |
+------------------------------------------------------------------------------------------------------
+|    0 | 1.968e+00 | 2.740e+00 | 2.745e-02 | 5.551e-01 | 6.543e-03 | 9.998e-01 |      499 |        0 |
+|    1 | 9.974e-01 | 1.500e+00 | 2.276e-02 | 1.331e-01 | 1.763e-02 | 8.787e-01 |      118 |        1 |
+|    2 | 8.461e-01 | 2.502e+07 | 2.460e-02 | 5.573e-01 | 1.821e-01 | 1.035e+00 |      499 |        9 |
+|    3 | 3.733e+04 | 4.887e+04 | 2.336e-02 | 5.127e-03 | 5.348e-03 | 3.087e-03 |        3 |        0 |
+|    4 | 1.723e+00 | 1.865e+00 | 2.364e-02 | 2.061e-02 | 6.157e-03 | 3.633e-01 |       17 |        0 |
+|    5 | 6.817e-01 |       nan | 2.244e-02 | 5.577e-01 | 1.633e-01 |       nan |      499 |        9 |
+|    6 |       nan |       nan | 2.359e-02 | 5.894e-01 | 5.750e-02 |       nan |      499 |        9 |
+|    7 |       nan |       nan | 2.533e-02 | 5.788e-01 | 5.847e-02 |       nan |      499 |        9 |
+|    8 |       nan |       nan | 2.358e-02 | 5.914e-01 | 6.338e-02 |       nan |      499 |        9 |
+|    9 |       nan |       nan | 2.745e-02 | 5.736e-01 | 1.547e-01 |       nan |      499 |        9 |
+|   10 |       nan |       nan | 2.610e-02 | 5.901e-01 | 5.252e-01 |       nan |      499 |        9 |
+|   11 |       nan |       nan | 4.181e-02 | 5.774e-01 | 8.001e-01 |       nan |      499 |        9 |
+|   12 |       nan |       nan | 2.398e-02 | 5.658e-01 | 6.334e-02 |       nan |      499 |        9 |
+|   13 |       nan |       nan | 2.276e-02 | 5.607e-01 | 5.857e-02 |       nan |      499 |        9 |
+|   14 |       nan |       nan | 2.305e-02 | 5.657e-01 | 7.006e-02 |       nan |      499 |        9 |
+|   15 |       nan |       nan | 2.573e-02 | 6.934e-01 | 1.051e-01 |       nan |      499 |        9 |
+|   16 |       nan |       nan | 2.512e-02 | 5.864e-01 | 1.400e-01 |       nan |      499 |        9 |
+|   17 |       nan |       nan | 2.478e-02 | 5.639e-01 | 6.634e-01 |       nan |      499 |        9 |
+|   18 |       nan |       nan | 3.380e-01 | 5.824e-01 | 5.981e-01 |       nan |      499 |        9 |
+|   19 |       nan |       nan | 2.710e-02 | 5.718e-01 | 5.672e-02 |       nan |      499 |        9 |
+|   20 |       nan |       nan | 2.407e-02 | 5.572e-01 | 1.285e-01 |       nan |      499 |        9 |
+|   21 |       nan |       nan | 2.558e-02 | 5.594e-01 | 7.296e-02 |       nan |      499 |        9 |
+|   22 |       nan |       nan | 2.432e-02 | 5.628e-01 | 5.565e-02 |       nan |      499 |        9 |
+|   23 |       nan |       nan | 2.420e-02 | 5.585e-01 | 1.872e-01 |       nan |      499 |        9 |
+|   24 |       nan |       nan | 2.541e-02 | 5.582e-01 | 5.801e-02 |       nan |      499 |        9 |
+|   25 |       nan |       nan | 2.281e-02 | 5.798e-01 | 6.203e-02 |       nan |      499 |        9 |
+|   26 |       nan |       nan | 4.165e-02 | 6.002e-01 | 3.889e-01 |       nan |      499 |        9 |
+|   27 |       nan |       nan | 2.350e-02 | 5.593e-01 | 6.391e-02 |       nan |      499 |        9 |
+|   28 |       nan |       nan | 2.401e-02 | 5.622e-01 | 7.903e-02 |       nan |      499 |        9 |
+|   29 |       nan |       nan | 2.598e-02 | 6.796e-01 | 2.967e-01 |       nan |      499 |        9 |
+|   30 |       nan |       nan | 2.322e-02 | 5.631e-01 | 5.762e-02 |       nan |      499 |        9 |
+|   31 |       nan |       nan | 4.798e-02 | 5.634e-01 | 6.610e-02 |       nan |      499 |        9 |
+|   32 |       nan |       nan | 3.511e-02 | 5.587e-01 | 3.920e-01 |       nan |      499 |        9 |
+|   33 |       nan |       nan | 7.710e-02 | 5.631e-01 | 5.918e-02 |       nan |      499 |        9 |
+|   34 |       nan |       nan | 2.534e-02 | 5.633e-01 | 5.793e-02 |       nan |      499 |        9 |
+|   35 |       nan |       nan | 3.382e-02 | 5.645e-01 | 3.798e-01 |       nan |      499 |        9 |
+|   36 |       nan |       nan | 2.326e-02 | 5.734e-01 | 1.247e+00 |       nan |      499 |        9 |
+|   37 |       nan |       nan | 2.709e-02 | 5.629e-01 | 1.236e+00 |       nan |      499 |        9 |
+|   38 |       nan |       nan | 2.734e-02 | 5.968e-01 | 3.070e-01 |       nan |      499 |        9 |
+|   39 |       nan |       nan | 2.417e-02 | 5.618e-01 | 5.984e-02 |       nan |      499 |        9 |
+|   40 |       nan |       nan | 2.784e-02 | 5.540e-01 | 5.677e-02 |       nan |      499 |        9 |
+|   41 |       nan |       nan | 2.464e-02 | 5.559e-01 | 5.916e-02 |       nan |      499 |        9 |
+|   42 |       nan |       nan | 1.736e-01 | 5.601e-01 | 4.971e-01 |       nan |      499 |        9 |
+|   43 |       nan |       nan | 2.752e-02 | 5.600e-01 | 5.967e-02 |       nan |      499 |        9 |
+|   44 |       nan |       nan | 2.514e-02 | 5.638e-01 | 2.762e-01 |       nan |      499 |        9 |
+|   45 |       nan |       nan | 3.673e-02 | 5.594e-01 | 9.679e-02 |       nan |      499 |        9 |
+|   46 |       nan |       nan | 2.388e-02 | 5.616e-01 | 5.908e-02 |       nan |      499 |        9 |
+|   47 |       nan |       nan | 2.807e-02 | 5.576e-01 | 3.883e-01 |       nan |      499 |        9 |
+|   48 |       nan |       nan | 2.469e-02 | 5.574e-01 | 7.386e-02 |       nan |      499 |        9 |
+|   49 |       nan |       nan | 2.902e-02 | 6.786e-01 | 9.101e-02 |       nan |      499 |        9 |
+|   50 |       nan |       nan | 8.317e-02 | 5.624e-01 | 2.158e-01 |       nan |      499 |        9 |
+|   51 |       nan |       nan | 2.387e-02 | 5.568e-01 | 5.797e-02 |       nan |      499 |        9 |
+|   52 |       nan |       nan | 3.298e-02 | 5.564e-01 | 1.217e+00 |       nan |      499 |        9 |
+|   53 |       nan |       nan | 3.344e-02 | 5.591e-01 | 7.629e-01 |       nan |      499 |        9 |
+|   54 |       nan |       nan | 3.017e-02 | 5.629e-01 | 2.307e-01 |       nan |      499 |        9 |
+|   55 |       nan |       nan | 2.521e-02 | 5.623e-01 | 6.619e-02 |       nan |      499 |        9 |
+|   56 |       nan |       nan | 2.555e-02 | 5.616e-01 | 7.537e-02 |       nan |      499 |        9 |
+|   57 |       nan |       nan | 2.978e-02 | 5.565e-01 | 4.718e-01 |       nan |      499 |        9 |
+|   58 |       nan |       nan | 2.667e-02 | 5.577e-01 | 6.319e-02 |       nan |      499 |        9 |
+|   59 |       nan |       nan | 2.344e-02 | 5.526e-01 | 6.498e-02 |       nan |      499 |        9 |
+|   60 |       nan |       nan | 2.631e-02 | 5.518e-01 | 6.883e-01 |       nan |      499 |        9 |
+|   61 |       nan |       nan | 1.360e-01 | 5.657e-01 | 8.826e-01 |       nan |      499 |        9 |
+|   62 |       nan |       nan | 1.069e-01 | 5.762e-01 | 5.743e-02 |       nan |      499 |        9 |
+|   63 |       nan |       nan | 2.433e-02 | 5.528e-01 | 6.698e-02 |       nan |      499 |        9 |
+|   64 |       nan |       nan | 3.807e-02 | 5.617e-01 | 7.749e-02 |       nan |      499 |        9 |
+|   65 |       nan |       nan | 2.568e-02 | 5.642e-01 | 9.412e-02 |       nan |      499 |        9 |
+|   66 |       nan |       nan | 1.574e-01 | 5.792e-01 | 6.490e-01 |       nan |      499 |        9 |
+|   67 |       nan |       nan | 2.751e-02 | 5.713e-01 | 1.509e+00 |       nan |      499 |        9 |
+|   68 |       nan |       nan | 2.473e-02 | 5.751e-01 | 3.315e-01 |       nan |      499 |        9 |
+|   69 |       nan |       nan | 2.610e-02 | 5.756e-01 | 1.031e-01 |       nan |      499 |        9 |
+|   70 |       nan |       nan | 2.515e-02 | 5.651e-01 | 1.994e-01 |       nan |      499 |        9 |
+|   71 |       nan |       nan | 2.738e-02 | 5.571e-01 | 7.380e-02 |       nan |      499 |        9 |
+|   72 |       nan |       nan | 3.664e-01 | 5.576e-01 | 5.746e-02 |       nan |      499 |        9 |
+|   73 |       nan |       nan | 2.692e-02 | 5.540e-01 | 6.320e-02 |       nan |      499 |        9 |
+|   74 |       nan |       nan | 2.694e-02 | 6.017e-01 | 1.619e+00 |       nan |      499 |        9 |
+|   75 |       nan |       nan | 2.761e-02 | 5.677e-01 | 5.894e-01 |       nan |      499 |        9 |
+|   76 |       nan |       nan | 4.117e-02 | 5.629e-01 | 7.471e-02 |       nan |      499 |        9 |
+|   77 |       nan |       nan | 2.583e-02 | 5.652e-01 | 6.361e-02 |       nan |      499 |        9 |
+|   78 |       nan |       nan | 2.655e-02 | 5.667e-01 | 4.575e-01 |       nan |      499 |        9 |
+|   79 |       nan |       nan | 3.648e-02 | 5.552e-01 | 6.986e-02 |       nan |      499 |        9 |
+|   80 |       nan |       nan | 2.830e-02 | 5.618e-01 | 7.422e-02 |       nan |      499 |        9 |
+|   81 |       nan |       nan | 2.469e-02 | 5.531e-01 | 5.582e-01 |       nan |      499 |        9 |
+|   82 |       nan |       nan | 2.519e-02 | 5.568e-01 | 6.216e-02 |       nan |      499 |        9 |
+|   83 |       nan |       nan | 2.362e-02 | 5.697e-01 | 1.058e+00 |       nan |      499 |        9 |
+|   84 |       nan |       nan | 1.585e-01 | 5.598e-01 | 6.605e-01 |       nan |      499 |        9 |
+|   85 |       nan |       nan | 2.296e-02 | 5.647e-01 | 2.231e-01 |       nan |      499 |        9 |
+|   86 |       nan |       nan | 2.325e-02 | 5.710e-01 | 5.791e-01 |       nan |      499 |        9 |
+|   87 |       nan |       nan | 2.126e-01 | 5.846e-01 | 6.836e-01 |       nan |      499 |        9 |
+|   88 |       nan |       nan | 4.026e-02 | 5.809e-01 | 5.462e-01 |       nan |      499 |        9 |
+|   89 |       nan |       nan | 2.884e-02 | 5.628e-01 | 1.840e-01 |       nan |      499 |        9 |
+|   90 |       nan |       nan | 2.280e-02 | 5.583e-01 | 5.981e-02 |       nan |      499 |        9 |
+|   91 |       nan |       nan | 2.246e-02 | 5.865e-01 | 6.917e-01 |       nan |      499 |        9 |
+|   92 |       nan |       nan | 5.375e-01 | 5.694e-01 | 5.699e-02 |       nan |      499 |        9 |
+|   93 |       nan |       nan | 2.610e-02 | 5.715e-01 | 7.318e-02 |       nan |      499 |        9 |
+|   94 |       nan |       nan | 2.599e-02 | 5.691e-01 | 2.757e-01 |       nan |      499 |        9 |
+|   95 |       nan |       nan | 2.461e-02 | 5.601e-01 | 7.208e-02 |       nan |      499 |        9 |
+|   96 |       nan |       nan | 2.555e-02 | 5.566e-01 | 6.106e-02 |       nan |      499 |        9 |
+|   97 |       nan |       nan | 2.520e-02 | 5.742e-01 | 2.160e-01 |       nan |      499 |        9 |
+|   98 |       nan |       nan | 2.177e-01 | 5.589e-01 | 6.543e-02 |       nan |      499 |        9 |
+|   99 |       nan |       nan | 9.122e-02 | 5.686e-01 | 1.764e-01 |       nan |      499 |        9 |
+|  100 |       nan |       nan | 1.018e+00 | 5.625e-01 | 9.878e-01 |       nan |      499 |        9 |
+|  101 |       nan |       nan | 2.622e-02 | 6.081e-01 | 5.899e-02 |       nan |      499 |        9 |
+|  102 |       nan |       nan | 2.435e-02 | 5.932e-01 | 6.173e-02 |       nan |      499 |        9 |
+|  103 |       nan |       nan | 2.453e-02 | 6.036e-01 | 1.914e-01 |       nan |      499 |        9 |
+|  104 |       nan |       nan | 3.870e-02 | 5.620e-01 | 6.090e-02 |       nan |      499 |        9 |
+|  105 |       nan |       nan | 2.685e-02 | 5.697e-01 | 6.208e-02 |       nan |      499 |        9 |
+|  106 |       nan |       nan | 2.635e-02 | 5.756e-01 | 1.024e+00 |       nan |      499 |        9 |
+|  107 |       nan |       nan | 2.565e-02 | 5.753e-01 | 5.855e-01 |       nan |      499 |        9 |
+|  108 |       nan |       nan | 2.586e-02 | 5.644e-01 | 7.525e-02 |       nan |      499 |        9 |
+|  109 |       nan |       nan | 2.642e-02 | 5.615e-01 | 2.580e-01 |       nan |      499 |        9 |
+|  110 |       nan |       nan | 2.457e-02 | 5.642e-01 | 5.786e-02 |       nan |      499 |        9 |
+|  111 |       nan |       nan | 2.643e-02 | 5.608e-01 | 6.938e-02 |       nan |      499 |        9 |
+|  112 |       nan |       nan | 2.708e-02 | 5.871e-01 | 6.437e-02 |       nan |      499 |        9 |
+|  113 |       nan |       nan | 2.893e-02 | 5.908e-01 | 6.733e-02 |       nan |      499 |        9 |
+|  114 |       nan |       nan | 2.598e-02 | 5.703e-01 | 6.256e-02 |       nan |      499 |        9 |
+|  115 |       nan |       nan | 2.771e-02 | 5.699e-01 | 5.373e-01 |       nan |      499 |        9 |
+|  116 |       nan |       nan | 1.080e-01 | 5.673e-01 | 6.443e-02 |       nan |      499 |        9 |
+|  117 |       nan |       nan | 2.539e-02 | 5.652e-01 | 2.527e-01 |       nan |      499 |        9 |
+|  118 |       nan |       nan | 6.046e-01 | 5.801e-01 | 1.534e-01 |       nan |      499 |        9 |
+|  119 |       nan |       nan | 2.257e-02 | 5.657e-01 | 2.179e-01 |       nan |      499 |        9 |
+|  120 |       nan |       nan | 3.193e-02 | 5.566e-01 | 1.208e+00 |       nan |      499 |        9 |
+|  121 |       nan |       nan | 5.537e-02 | 5.702e-01 | 1.250e+00 |       nan |      499 |        9 |
+|  122 |       nan |       nan | 2.340e-02 | 5.698e-01 | 3.799e-01 |       nan |      499 |        9 |
+|  123 |       nan |       nan | 2.377e-02 | 5.684e-01 | 2.371e+00 |       nan |      499 |        9 |
+|  124 |       nan |       nan | 1.443e-01 | 5.730e-01 | 2.721e-01 |       nan |      499 |        9 |
+|  125 |       nan |       nan | 7.654e-02 | 5.667e-01 | 7.545e-01 |       nan |      499 |        9 |
+|  126 |       nan |       nan | 2.319e-02 | 5.599e-01 | 6.053e-02 |       nan |      499 |        9 |
+|  127 |       nan |       nan | 2.498e-02 | 5.574e-01 | 1.417e+00 |       nan |      499 |        9 |
+|  128 |       nan |       nan | 2.401e-02 | 5.649e-01 | 9.367e-01 |       nan |      499 |        9 |
+|  129 |       nan |       nan | 3.091e-01 | 5.679e-01 | 7.681e-02 |       nan |      499 |        9 |
+|  130 |       nan |       nan | 2.747e-02 | 5.753e-01 | 7.557e-02 |       nan |      499 |        9 |
+|  131 |       nan |       nan | 2.656e-02 | 5.877e-01 | 7.604e-02 |       nan |      499 |        9 |
+|  132 |       nan |       nan | 3.212e-01 | 5.800e-01 | 8.118e-02 |       nan |      499 |        9 |
+|  133 |       nan |       nan | 3.090e-02 | 6.185e-01 | 6.314e-02 |       nan |      499 |        9 |
+|  134 |       nan |       nan | 2.547e-02 | 5.910e-01 | 3.979e-01 |       nan |      499 |        9 |
+|  135 |       nan |       nan | 2.280e-02 | 5.739e-01 | 6.552e-02 |       nan |      499 |        9 |
+|  136 |       nan |       nan | 2.542e-02 | 5.917e-01 | 6.096e-02 |       nan |      499 |        9 |
+|  137 |       nan |       nan | 2.854e-02 | 5.914e-01 | 3.970e-01 |       nan |      499 |        9 |
+|  138 |       nan |       nan | 2.122e-01 | 5.918e-01 | 8.410e-02 |       nan |      499 |        9 |
+|  139 |       nan |       nan | 2.587e-02 | 5.721e-01 | 1.148e-01 |       nan |      499 |        9 |
+|  140 |       nan |       nan | 2.408e-02 | 5.729e-01 | 9.122e-02 |       nan |      499 |        9 |
+|  141 |       nan |       nan | 2.289e-02 | 5.692e-01 | 6.176e-02 |       nan |      499 |        9 |
+|  142 |       nan |       nan | 2.511e-02 | 5.669e-01 | 5.773e-02 |       nan |      499 |        9 |
+|  143 |       nan |       nan | 2.433e-02 | 5.730e-01 | 4.211e-01 |       nan |      499 |        9 |
+|  144 |       nan |       nan | 2.704e-02 | 5.649e-01 | 8.855e-01 |       nan |      499 |        9 |
+|  145 |       nan |       nan | 1.964e-01 | 5.642e-01 | 8.038e-01 |       nan |      499 |        9 |
+|  146 |       nan |       nan | 2.662e-02 | 5.773e-01 | 5.745e-02 |       nan |      499 |        9 |
+|  147 |       nan |       nan | 2.471e-02 | 5.765e-01 | 2.466e-01 |       nan |      499 |        9 |
+|  148 |       nan |       nan | 4.031e-02 | 5.744e-01 | 6.177e-02 |       nan |      499 |        9 |
+|  149 |       nan |       nan | 2.461e-02 | 5.616e-01 | 5.776e-02 |       nan |      499 |        9 |
+|  150 |       nan |       nan | 3.242e-02 | 5.604e-01 | 2.127e-01 |       nan |      499 |        9 |
+|  151 |       nan |       nan | 1.977e-01 | 5.625e-01 | 5.829e-02 |       nan |      499 |        9 |
+|  152 |       nan |       nan | 2.432e-02 | 5.612e-01 | 7.287e-02 |       nan |      499 |        9 |
+|  153 |       nan |       nan | 2.443e-02 | 5.757e-01 | 8.501e-02 |       nan |      499 |        9 |
+|  154 |       nan |       nan | 3.610e-01 | 5.726e-01 | 5.756e-02 |       nan |      499 |        9 |
+|  155 |       nan |       nan | 2.533e-02 | 5.741e-01 | 5.972e-02 |       nan |      499 |        9 |
+|  156 |       nan |       nan | 2.510e-02 | 5.885e-01 | 1.686e+00 |       nan |      499 |        9 |
+|  157 |       nan |       nan | 2.644e-02 | 5.854e-01 | 1.546e+00 |       nan |      499 |        9 |
+|  158 |       nan |       nan | 9.842e-02 | 5.593e-01 | 5.900e-02 |       nan |      499 |        9 |
+|  159 |       nan |       nan | 2.430e-02 | 5.643e-01 | 7.380e-02 |       nan |      499 |        9 |
+|  160 |       nan |       nan | 2.518e-02 | 5.699e-01 | 3.617e-01 |       nan |      499 |        9 |
+|  161 |       nan |       nan | 2.554e-02 | 5.583e-01 | 5.646e-02 |       nan |      499 |        9 |
+|  162 |       nan |       nan | 2.466e-02 | 6.094e-01 | 8.545e-02 |       nan |      499 |        9 |
+|  163 |       nan |       nan | 3.047e-02 | 6.795e-01 | 7.082e-02 |       nan |      499 |        9 |
+|  164 |       nan |       nan | 3.157e-02 | 6.703e-01 | 1.441e+00 |       nan |      499 |        9 |
+|  165 |       nan |       nan | 1.291e-01 | 5.683e-01 | 6.524e-02 |       nan |      499 |        9 |
+|  166 |       nan |       nan | 2.617e-02 | 5.690e-01 | 2.391e-01 |       nan |      499 |        9 |
+|  167 |       nan |       nan | 2.339e-02 | 5.677e-01 | 5.873e-02 |       nan |      499 |        9 |
+|  168 |       nan |       nan | 2.442e-02 | 5.686e-01 | 5.782e-01 |       nan |      499 |        9 |
+|  169 |       nan |       nan | 8.552e-02 | 5.700e-01 | 2.268e+00 |       nan |      499 |        9 |
+|  170 |       nan |       nan | 7.885e-01 | 5.708e-01 | 1.094e+00 |       nan |      499 |        9 |
+|  171 |       nan |       nan | 4.475e-01 | 5.684e-01 | 2.193e+00 |       nan |      499 |        9 |
+|  172 |       nan |       nan | 9.968e-01 | 5.980e-01 | 2.351e+00 |       nan |      499 |        9 |
+|  173 |       nan |       nan | 1.147e+00 | 5.832e-01 | 1.235e+00 |       nan |      499 |        9 |
+|  174 |       nan |       nan | 1.757e-01 | 5.573e-01 | 1.916e+00 |       nan |      499 |        9 |
+|  175 |       nan |       nan | 4.763e-01 | 5.733e-01 | 2.279e+00 |       nan |      499 |        9 |
+|  176 |       nan |       nan | 5.198e-01 | 5.652e-01 | 6.913e-02 |       nan |      499 |        9 |
+|  177 |       nan |       nan | 2.732e-02 | 5.642e-01 | 2.575e-01 |       nan |      499 |        9 |
+|  178 |       nan |       nan | 2.241e-02 | 5.590e-01 | 7.094e-02 |       nan |      499 |        9 |
+|  179 |       nan |       nan | 2.547e-02 | 5.842e-01 | 8.208e-02 |       nan |      499 |        9 |
+|  180 |       nan |       nan | 2.248e-02 | 5.603e-01 | 3.922e-01 |       nan |      499 |        9 |
+|  181 |       nan |       nan | 2.469e-02 | 5.624e-01 | 5.665e-02 |       nan |      499 |        9 |
+|  182 |       nan |       nan | 2.859e-02 | 5.590e-01 | 5.791e-02 |       nan |      499 |        9 |
+|  183 |       nan |       nan | 2.632e-02 | 5.842e-01 | 6.371e-02 |       nan |      499 |        9 |
+|  184 |       nan |       nan | 3.508e-01 | 5.576e-01 | 6.100e-02 |       nan |      499 |        9 |
+|  185 |       nan |       nan | 2.679e-02 | 5.583e-01 | 5.798e-02 |       nan |      499 |        9 |
+|  186 |       nan |       nan | 3.196e-02 | 5.634e-01 | 1.176e-01 |       nan |      499 |        9 |
+|  187 |       nan |       nan | 1.913e-01 | 5.715e-01 | 2.759e-01 |       nan |      499 |        9 |
+|  188 |       nan |       nan | 2.084e-01 | 5.552e-01 | 7.045e-02 |       nan |      499 |        9 |
+|  189 |       nan |       nan | 2.888e-02 | 5.532e-01 | 2.530e-01 |       nan |      499 |        9 |
+|  190 |       nan |       nan | 5.178e-02 | 5.611e-01 | 5.681e-02 |       nan |      499 |        9 |
+|  191 |       nan |       nan | 2.502e-02 | 5.660e-01 | 5.896e-02 |       nan |      499 |        9 |
+|  192 |       nan |       nan | 2.295e-02 | 5.645e-01 | 2.153e-01 |       nan |      499 |        9 |
+|  193 |       nan |       nan | 1.946e-01 | 5.651e-01 | 6.055e-02 |       nan |      499 |        9 |
+|  194 |       nan |       nan | 2.372e-02 | 5.690e-01 | 5.703e-02 |       nan |      499 |        9 |
+|  195 |       nan |       nan | 2.626e-02 | 5.695e-01 | 5.791e-02 |       nan |      499 |        9 |
+|  196 |       nan |       nan | 2.466e-02 | 5.651e-01 | 7.154e-02 |       nan |      499 |        9 |
+|  197 |       nan |       nan | 2.456e-02 | 5.897e-01 | 6.700e-02 |       nan |      499 |        9 |
+|  198 |       nan |       nan | 2.658e-02 | 5.862e-01 | 7.003e-02 |       nan |      499 |        9 |
+|  199 |       nan |       nan | 2.579e-02 | 5.735e-01 | 8.626e-02 |       nan |      499 |        9 |
+|  200 |       nan |       nan | 2.348e-02 | 5.679e-01 | 5.732e-02 |       nan |      499 |        9 |
+|  201 |       nan |       nan | 2.452e-02 | 5.673e-01 | 6.040e-02 |       nan |      499 |        9 |
+|  202 |       nan |       nan | 2.369e-02 | 5.702e-01 | 2.092e-01 |       nan |      499 |        9 |
+|  203 |       nan |       nan | 2.590e-02 | 5.636e-01 | 4.550e-01 |       nan |      499 |        9 |
+|  204 |       nan |       nan | 2.368e-02 | 5.902e-01 | 3.401e-01 |       nan |      499 |        9 |
+|  205 |       nan |       nan | 3.214e-02 | 5.731e-01 | 6.360e-02 |       nan |      499 |        9 |
+|  206 |       nan |       nan | 2.402e-02 | 5.698e-01 | 5.714e-02 |       nan |      499 |        9 |
+|  207 |       nan |       nan | 2.539e-02 | 5.672e-01 | 6.081e-02 |       nan |      499 |        9 |
+|  208 |       nan |       nan | 2.268e-02 | 5.792e-01 | 2.572e-01 |       nan |      499 |        9 |
+|  209 |       nan |       nan | 2.367e-02 | 5.606e-01 | 8.920e-02 |       nan |      499 |        9 |
+|  210 |       nan |       nan | 2.633e-02 | 5.625e-01 | 6.005e-02 |       nan |      499 |        9 |
+|  211 |       nan |       nan | 2.600e-02 | 5.666e-01 | 4.474e-01 |       nan |      499 |        9 |
+|  212 |       nan |       nan | 2.378e-02 | 5.607e-01 | 5.735e-02 |       nan |      499 |        9 |
+|  213 |       nan |       nan | 2.434e-02 | 5.599e-01 | 5.919e-02 |       nan |      499 |        9 |
+|  214 |       nan |       nan | 2.269e-02 | 5.624e-01 | 2.140e-01 |       nan |      499 |        9 |
+|  215 |       nan |       nan | 1.948e-01 | 5.596e-01 | 5.709e-02 |       nan |      499 |        9 |
+|  216 |       nan |       nan | 2.353e-02 | 5.618e-01 | 6.085e-02 |       nan |      499 |        9 |
+|  217 |       nan |       nan | 3.483e-02 | 5.605e-01 | 6.043e-02 |       nan |      499 |        9 |
+|  218 |       nan |       nan | 2.291e-02 | 5.621e-01 | 5.540e-02 |       nan |      499 |        9 |
+|  219 |       nan |       nan | 2.431e-02 | 5.626e-01 | 9.822e-02 |       nan |      499 |        9 |
+|  220 |       nan |       nan | 2.853e-02 | 5.817e-01 | 1.817e-01 |       nan |      499 |        9 |
+|  221 |       nan |       nan | 2.597e-02 | 5.590e-01 | 5.615e-02 |       nan |      499 |        9 |
+|  222 |       nan |       nan | 2.319e-02 | 5.573e-01 | 6.839e-02 |       nan |      499 |        9 |
+|  223 |       nan |       nan | 2.448e-02 | 5.675e-01 | 5.857e-02 |       nan |      499 |        9 |
+|  224 |       nan |       nan | 2.290e-02 | 5.700e-01 | 4.037e-01 |       nan |      499 |        9 |
+|  225 |       nan |       nan | 2.315e-02 | 5.619e-01 | 5.656e-02 |       nan |      499 |        9 |
+|  226 |       nan |       nan | 2.456e-02 | 5.624e-01 | 5.698e-02 |       nan |      499 |        9 |
+|  227 |       nan |       nan | 2.297e-02 | 5.663e-01 | 5.726e-02 |       nan |      499 |        9 |
+|  228 |       nan |       nan | 2.533e-02 | 5.895e-01 | 5.960e-02 |       nan |      499 |        9 |
+|  229 |       nan |       nan | 2.471e-02 | 5.702e-01 | 5.703e-02 |       nan |      499 |        9 |
+|  230 |       nan |       nan | 2.433e-02 | 5.678e-01 | 5.740e-02 |       nan |      499 |        9 |
+|  231 |       nan |       nan | 2.357e-02 | 5.666e-01 | 1.450e-01 |       nan |      499 |        9 |
+|  232 |       nan |       nan | 2.281e-02 | 5.712e-01 | 2.431e-01 |       nan |      499 |        9 |
+|  233 |       nan |       nan | 2.686e-02 | 5.644e-01 | 5.962e-02 |       nan |      499 |        9 |
+|  234 |       nan |       nan | 2.414e-02 | 5.636e-01 | 2.429e-01 |       nan |      499 |        9 |
+|  235 |       nan |       nan | 2.575e-02 | 5.600e-01 | 6.005e-02 |       nan |      499 |        9 |
+|  236 |       nan |       nan | 3.518e-02 | 5.577e-01 | 5.786e-02 |       nan |      499 |        9 |
+|  237 |       nan |       nan | 2.316e-02 | 5.608e-01 | 5.682e-02 |       nan |      499 |        9 |
+|  238 |       nan |       nan | 1.743e-01 | 5.851e-01 | 6.332e-02 |       nan |      499 |        9 |
+|  239 |       nan |       nan | 2.399e-02 | 6.072e-01 | 6.212e-02 |       nan |      499 |        9 |
+|  240 |       nan |       nan | 4.328e-02 | 5.785e-01 | 6.320e-02 |       nan |      499 |        9 |
+|  241 |       nan |       nan | 2.464e-02 | 5.826e-01 | 6.204e-02 |       nan |      499 |        9 |
+|  242 |       nan |       nan | 2.516e-02 | 5.707e-01 | 7.975e-02 |       nan |      499 |        9 |
+|  243 |       nan |       nan | 2.845e-02 | 6.836e-01 | 6.364e-02 |       nan |      499 |        9 |
+|  244 |       nan |       nan | 2.609e-02 | 6.851e-01 | 6.529e-02 |       nan |      499 |        9 |
+|  245 |       nan |       nan | 2.593e-02 | 6.861e-01 | 1.023e-01 |       nan |      499 |        9 |
+|  246 |       nan |       nan | 2.851e-02 | 5.648e-01 | 6.544e-02 |       nan |      499 |        9 |
+|  247 |       nan |       nan | 2.580e-02 | 5.779e-01 | 7.291e-02 |       nan |      499 |        9 |
+|  248 |       nan |       nan | 3.006e-02 | 6.270e-01 | 5.946e-02 |       nan |      499 |        9 |
+|  249 |       nan |       nan | 2.342e-02 | 5.518e-01 | 5.513e-02 |       nan |      499 |        9 |
+|  250 |       nan |       nan | 2.575e-02 | 5.546e-01 | 3.839e-01 |       nan |      499 |        9 |
+|  251 |       nan |       nan | 2.328e-02 | 5.601e-01 | 7.622e-02 |       nan |      499 |        9 |
+|  252 |       nan |       nan | 2.480e-02 | 5.572e-01 | 5.797e-02 |       nan |      499 |        9 |
+|  253 |       nan |       nan | 2.511e-02 | 5.584e-01 | 7.670e-02 |       nan |      499 |        9 |
+|  254 |       nan |       nan | 2.855e-02 | 6.292e-01 | 2.696e-01 |       nan |      499 |        9 |
+|  255 |       nan |       nan | 2.460e-02 | 5.579e-01 | 5.839e-02 |       nan |      499 |        9 |
+|  256 |       nan |       nan | 2.328e-02 | 5.538e-01 | 7.764e-02 |       nan |      499 |        9 |
+|  257 |       nan |       nan | 2.563e-02 | 5.642e-01 | 6.267e-02 |       nan |      499 |        9 |
+|  258 |       nan |       nan | 2.287e-02 | 5.616e-01 | 5.918e-02 |       nan |      499 |        9 |
+|  259 |       nan |       nan | 2.377e-02 | 5.624e-01 | 6.395e-02 |       nan |      499 |        9 |
+|  260 |       nan |       nan | 2.842e-02 | 5.649e-01 | 2.437e-01 |       nan |      499 |        9 |
+|  261 |       nan |       nan | 2.326e-02 | 5.543e-01 | 6.946e-02 |       nan |      499 |        9 |
+|  262 |       nan |       nan | 2.367e-02 | 5.516e-01 | 7.387e-02 |       nan |      499 |        9 |
+|  263 |       nan |       nan | 2.670e-02 | 5.617e-01 | 2.119e-01 |       nan |      499 |        9 |
+|  264 |       nan |       nan | 5.341e-01 | 5.631e-01 | 7.230e-02 |       nan |      499 |        9 |
+|  265 |       nan |       nan | 2.452e-02 | 5.686e-01 | 1.997e-01 |       nan |      499 |        9 |
+|  266 |       nan |       nan | 2.573e-02 | 5.860e-01 | 7.480e-02 |       nan |      499 |        9 |
+|  267 |       nan |       nan | 2.341e-02 | 5.633e-01 | 5.665e-02 |       nan |      499 |        9 |
+|  268 |       nan |       nan | 2.424e-02 | 5.591e-01 | 5.776e-02 |       nan |      499 |        9 |
+|  269 |       nan |       nan | 2.365e-02 | 5.635e-01 | 3.102e-01 |       nan |      499 |        9 |
+|  270 |       nan |       nan | 2.367e-02 | 5.578e-01 | 5.982e-02 |       nan |      499 |        9 |
+|  271 |       nan |       nan | 2.316e-02 | 5.568e-01 | 5.727e-02 |       nan |      499 |        9 |
+|  272 |       nan |       nan | 3.631e-02 | 5.616e-01 | 6.425e-02 |       nan |      499 |        9 |
+|  273 |       nan |       nan | 2.497e-02 | 5.611e-01 | 5.696e-02 |       nan |      499 |        9 |
+|  274 |       nan |       nan | 2.324e-02 | 5.826e-01 | 8.194e-02 |       nan |      499 |        9 |
+|  275 |       nan |       nan | 3.733e-02 | 5.897e-01 | 1.264e-01 |       nan |      499 |        9 |
+|  276 |       nan |       nan | 2.639e-02 | 5.712e-01 | 6.000e-02 |       nan |      499 |        9 |
+|  277 |       nan |       nan | 2.290e-02 | 5.630e-01 | 6.046e-02 |       nan |      499 |        9 |
+|  278 |       nan |       nan | 2.398e-02 | 5.962e-01 | 7.599e-02 |       nan |      499 |        9 |
+|  279 |       nan |       nan | 3.360e-02 | 5.671e-01 | 4.332e-01 |       nan |      499 |        9 |
+|  280 |       nan |       nan | 2.328e-02 | 5.679e-01 | 1.766e-01 |       nan |      499 |        9 |
+|  281 |       nan |       nan | 2.236e-02 | 5.771e-01 | 2.955e+00 |       nan |      499 |        9 |
+|  282 |       nan |       nan | 1.323e+00 | 5.956e-01 | 2.921e+00 |       nan |      499 |        9 |
+|  283 |       nan |       nan | 1.244e+00 | 5.960e-01 | 2.948e+00 |       nan |      499 |        9 |
+|  284 |       nan |       nan | 1.343e+00 | 5.862e-01 | 2.997e+00 |       nan |      499 |        9 |
+|  285 |       nan |       nan | 1.495e+00 | 7.996e-01 | 3.497e+00 |       nan |      499 |        9 |
+|  286 |       nan |       nan | 1.562e+00 | 8.095e-01 | 3.405e+00 |       nan |      499 |        9 |
+|  287 |       nan |       nan | 1.476e+00 | 7.833e-01 | 3.358e+00 |       nan |      499 |        9 |
+|  288 |       nan |       nan | 1.525e+00 | 7.954e-01 | 3.411e+00 |       nan |      499 |        9 |
+|  289 |       nan |       nan | 1.507e+00 | 7.937e-01 | 3.332e+00 |       nan |      499 |        9 |
+|  290 |       nan |       nan | 1.464e+00 | 7.955e-01 | 3.370e+00 |       nan |      499 |        9 |
+|  291 |       nan |       nan | 1.528e+00 | 7.845e-01 | 3.370e+00 |       nan |      499 |        9 |
+|  292 |       nan |       nan | 1.590e+00 | 8.035e-01 | 3.429e+00 |       nan |      499 |        9 |
+|  293 |       nan |       nan | 1.544e+00 | 8.031e-01 | 3.552e+00 |       nan |      499 |        9 |
+|  294 |       nan |       nan | 1.632e+00 | 8.035e-01 | 3.423e+00 |       nan |      499 |        9 |
+|  295 |       nan |       nan | 1.534e+00 | 8.130e-01 | 3.463e+00 |       nan |      499 |        9 |
+|  296 |       nan |       nan | 1.588e+00 | 9.442e-01 | 3.407e+00 |       nan |      499 |        9 |
+|  297 |       nan |       nan | 1.500e+00 | 8.015e-01 | 3.482e+00 |       nan |      499 |        9 |
+|  298 |       nan |       nan | 1.466e+00 | 7.984e-01 | 3.383e+00 |       nan |      499 |        9 |
+|  299 |       nan |       nan | 1.552e+00 | 8.100e-01 | 3.432e+00 |       nan |      499 |        9 |
+|  300 |       nan |       nan | 1.492e+00 | 8.526e-01 | 3.390e+00 |       nan |      499 |        9 |
+|  301 |       nan |       nan | 1.529e+00 | 7.915e-01 | 3.454e+00 |       nan |      499 |        9 |
+|  302 |       nan |       nan | 1.507e+00 | 7.972e-01 | 3.357e+00 |       nan |      499 |        9 |
+|  303 |       nan |       nan | 1.480e+00 | 7.895e-01 | 3.584e+00 |       nan |      499 |        9 |
+|  304 |       nan |       nan | 1.521e+00 | 7.857e-01 | 3.517e+00 |       nan |      499 |        9 |
+|  305 |       nan |       nan | 1.557e+00 | 7.789e-01 | 3.459e+00 |       nan |      499 |        9 |
+|  306 |       nan |       nan | 1.562e+00 | 8.186e-01 | 3.499e+00 |       nan |      499 |        9 |
+|  307 |       nan |       nan | 1.567e+00 | 8.000e-01 | 3.400e+00 |       nan |      499 |        9 |
+|  308 |       nan |       nan | 1.466e+00 | 7.759e-01 | 3.382e+00 |       nan |      499 |        9 |
+|  309 |       nan |       nan | 1.524e+00 | 8.031e-01 | 3.404e+00 |       nan |      499 |        9 |
+|  310 |       nan |       nan | 1.484e+00 | 8.263e-01 | 8.491e-01 |       nan |      499 |        9 |
+|  311 |       nan |       nan | 2.398e-02 | 5.966e-01 | 4.023e-01 |       nan |      499 |        9 |
+|  312 |       nan |       nan | 5.341e-02 | 5.994e-01 | 5.790e-02 |       nan |      499 |        9 |
+|  313 |       nan |       nan | 2.717e-02 | 5.680e-01 | 7.922e-02 |       nan |      499 |        9 |
+|  314 |       nan |       nan | 2.317e-02 | 5.980e-01 | 9.212e-02 |       nan |      499 |        9 |
+|  315 |       nan |       nan | 2.621e-02 | 5.993e-01 | 7.219e-02 |       nan |      499 |        9 |
+|  316 |       nan |       nan | 2.663e-02 | 6.049e-01 | 5.573e-02 |       nan |      499 |        9 |
+|  317 |       nan |       nan | 2.698e-02 | 5.515e-01 | 5.696e-02 |       nan |      499 |        9 |
+|  318 |       nan |       nan | 2.340e-02 | 5.547e-01 | 3.777e-01 |       nan |      499 |        9 |
+|  319 |       nan |       nan | 2.304e-02 | 5.558e-01 | 6.116e-02 |       nan |      499 |        9 |
+|  320 |       nan |       nan | 2.604e-02 | 5.588e-01 | 2.716e-01 |       nan |      499 |        9 |
+|  321 |       nan |       nan | 2.386e-02 | 5.558e-01 | 3.598e-01 |       nan |      499 |        9 |
+|  322 |       nan |       nan | 2.561e-02 | 5.621e-01 | 5.868e-02 |       nan |      499 |        9 |
+|  323 |       nan |       nan | 2.267e-02 | 6.047e-01 | 7.671e-02 |       nan |      499 |        9 |
+|  324 |       nan |       nan | 2.801e-02 | 6.813e-01 | 5.314e-01 |       nan |      499 |        9 |
+|  325 |       nan |       nan | 2.437e-02 | 5.720e-01 | 5.912e-02 |       nan |      499 |        9 |
+|  326 |       nan |       nan | 2.438e-02 | 5.625e-01 | 6.251e-02 |       nan |      499 |        9 |
+|  327 |       nan |       nan | 2.314e-02 | 5.703e-01 | 5.910e-02 |       nan |      499 |        9 |
+|  328 |       nan |       nan | 2.415e-02 | 5.865e-01 | 2.187e+00 |       nan |      499 |        9 |
+|  329 |       nan |       nan | 1.376e+00 | 5.823e-01 | 2.247e+00 |       nan |      499 |        9 |
+|  330 |       nan |       nan | 2.357e-02 | 5.601e-01 | 6.579e-02 |       nan |      499 |        9 |
+|  331 |       nan |       nan | 2.519e-02 | 5.709e-01 | 7.150e-02 |       nan |      499 |        9 |
+|  332 |       nan |       nan | 2.562e-02 | 5.536e-01 | 3.516e-01 |       nan |      499 |        9 |
+|  333 |       nan |       nan | 2.555e-02 | 5.772e-01 | 2.091e+00 |       nan |      499 |        9 |
+|  334 |       nan |       nan | 1.304e+00 | 5.746e-01 | 2.881e+00 |       nan |      499 |        9 |
+|  335 |       nan |       nan | 1.331e+00 | 5.884e-01 | 2.900e+00 |       nan |      499 |        9 |
+|  336 |       nan |       nan | 1.327e+00 | 6.007e-01 | 2.908e+00 |       nan |      499 |        9 |
+|  337 |       nan |       nan | 1.245e+00 | 5.803e-01 | 2.881e+00 |       nan |      499 |        9 |
+|  338 |       nan |       nan | 1.326e+00 | 6.074e-01 | 2.892e+00 |       nan |      499 |        9 |
+|  339 |       nan |       nan | 1.335e+00 | 5.743e-01 | 2.906e+00 |       nan |      499 |        9 |
+|  340 |       nan |       nan | 1.237e+00 | 5.838e-01 | 2.963e+00 |       nan |      499 |        9 |
+|  341 |       nan |       nan | 1.309e+00 | 5.913e-01 | 2.950e+00 |       nan |      499 |        9 |
+|  342 |       nan |       nan | 1.322e+00 | 5.789e-01 | 2.936e+00 |       nan |      499 |        9 |
+|  343 |       nan |       nan | 1.322e+00 | 5.830e-01 | 2.932e+00 |       nan |      499 |        9 |
+|  344 |       nan |       nan | 1.342e+00 | 6.148e-01 | 2.944e+00 |       nan |      499 |        9 |
+|  345 |       nan |       nan | 1.324e+00 | 5.895e-01 | 2.955e+00 |       nan |      499 |        9 |
+|  346 |       nan |       nan | 1.345e+00 | 5.846e-01 | 2.956e+00 |       nan |      499 |        9 |
+|  347 |       nan |       nan | 1.335e+00 | 5.790e-01 | 2.987e+00 |       nan |      499 |        9 |
+|  348 |       nan |       nan | 1.336e+00 | 5.872e-01 | 2.990e+00 |       nan |      499 |        9 |
+|  349 |       nan |       nan | 1.354e+00 | 5.957e-01 | 2.981e+00 |       nan |      499 |        9 |
+|  350 |       nan |       nan | 1.349e+00 | 5.861e-01 | 2.943e+00 |       nan |      499 |        9 |
+|  351 |       nan |       nan | 1.334e+00 | 5.808e-01 | 2.943e+00 |       nan |      499 |        9 |
+|  352 |       nan |       nan | 1.343e+00 | 5.689e-01 | 2.932e+00 |       nan |      499 |        9 |
+|  353 |       nan |       nan | 1.330e+00 | 6.175e-01 | 2.928e+00 |       nan |      499 |        9 |
+|  354 |       nan |       nan | 1.307e+00 | 5.884e-01 | 2.912e+00 |       nan |      499 |        9 |
+|  355 |       nan |       nan | 1.311e+00 | 5.807e-01 | 2.883e+00 |       nan |      499 |        9 |
+|  356 |       nan |       nan | 1.305e+00 | 5.711e-01 | 2.778e+00 |       nan |      499 |        9 |
+|  357 |       nan |       nan | 1.305e+00 | 5.785e-01 | 2.910e+00 |       nan |      499 |        9 |
+|  358 |       nan |       nan | 1.293e+00 | 5.782e-01 | 2.893e+00 |       nan |      499 |        9 |
+|  359 |       nan |       nan | 1.301e+00 | 5.869e-01 | 2.908e+00 |       nan |      499 |        9 |
+|  360 |       nan |       nan | 1.315e+00 | 5.734e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  361 |       nan |       nan | 1.296e+00 | 5.958e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  362 |       nan |       nan | 1.298e+00 | 5.922e-01 | 2.898e+00 |       nan |      499 |        9 |
+|  363 |       nan |       nan | 1.292e+00 | 5.849e-01 | 2.002e+00 |       nan |      499 |        9 |
+|  364 |       nan |       nan | 1.293e+00 | 5.838e-01 | 2.880e+00 |       nan |      499 |        9 |
+|  365 |       nan |       nan | 1.299e+00 | 5.753e-01 | 2.885e+00 |       nan |      499 |        9 |
+|  366 |       nan |       nan | 1.245e+00 | 5.866e-01 | 2.899e+00 |       nan |      499 |        9 |
+|  367 |       nan |       nan | 1.316e+00 | 5.769e-01 | 2.888e+00 |       nan |      499 |        9 |
+|  368 |       nan |       nan | 1.314e+00 | 5.866e-01 | 2.893e+00 |       nan |      499 |        9 |
+|  369 |       nan |       nan | 1.305e+00 | 5.758e-01 | 2.888e+00 |       nan |      499 |        9 |
+|  370 |       nan |       nan | 1.237e+00 | 5.841e-01 | 2.882e+00 |       nan |      499 |        9 |
+|  371 |       nan |       nan | 1.303e+00 | 5.867e-01 | 2.807e+00 |       nan |      499 |        9 |
+|  372 |       nan |       nan | 1.307e+00 | 5.876e-01 | 2.879e+00 |       nan |      499 |        9 |
+|  373 |       nan |       nan | 1.307e+00 | 5.913e-01 | 2.940e+00 |       nan |      499 |        9 |
+|  374 |       nan |       nan | 1.330e+00 | 6.105e-01 | 2.919e+00 |       nan |      499 |        9 |
+|  375 |       nan |       nan | 1.303e+00 | 5.695e-01 | 2.893e+00 |       nan |      499 |        9 |
+|  376 |       nan |       nan | 1.296e+00 | 5.807e-01 | 2.891e+00 |       nan |      499 |        9 |
+|  377 |       nan |       nan | 1.230e+00 | 5.765e-01 | 2.906e+00 |       nan |      499 |        9 |
+|  378 |       nan |       nan | 1.295e+00 | 5.827e-01 | 2.879e+00 |       nan |      499 |        9 |
+|  379 |       nan |       nan | 1.301e+00 | 5.805e-01 | 2.882e+00 |       nan |      499 |        9 |
+|  380 |       nan |       nan | 1.317e+00 | 5.836e-01 | 2.886e+00 |       nan |      499 |        9 |
+|  381 |       nan |       nan | 1.311e+00 | 5.916e-01 | 2.884e+00 |       nan |      499 |        9 |
+|  382 |       nan |       nan | 1.293e+00 | 5.829e-01 | 2.890e+00 |       nan |      499 |        9 |
+|  383 |       nan |       nan | 1.331e+00 | 6.073e-01 | 2.827e+00 |       nan |      499 |        9 |
+|  384 |       nan |       nan | 1.315e+00 | 5.768e-01 | 2.812e+00 |       nan |      499 |        9 |
+|  385 |       nan |       nan | 1.238e+00 | 5.823e-01 | 2.910e+00 |       nan |      499 |        9 |
+|  386 |       nan |       nan | 1.306e+00 | 6.019e-01 | 2.950e+00 |       nan |      499 |        9 |
+|  387 |       nan |       nan | 1.304e+00 | 5.812e-01 | 2.909e+00 |       nan |      499 |        9 |
+|  388 |       nan |       nan | 1.325e+00 | 5.844e-01 | 2.875e+00 |       nan |      499 |        9 |
+|  389 |       nan |       nan | 1.303e+00 | 5.890e-01 | 2.815e+00 |       nan |      499 |        9 |
+|  390 |       nan |       nan | 1.308e+00 | 5.748e-01 | 2.903e+00 |       nan |      499 |        9 |
+|  391 |       nan |       nan | 1.241e+00 | 5.813e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  392 |       nan |       nan | 1.231e+00 | 5.746e-01 | 2.891e+00 |       nan |      499 |        9 |
+|  393 |       nan |       nan | 1.325e+00 | 6.053e-01 | 2.985e+00 |       nan |      499 |        9 |
+|  394 |       nan |       nan | 1.346e+00 | 5.898e-01 | 2.964e+00 |       nan |      499 |        9 |
+|  395 |       nan |       nan | 1.341e+00 | 5.798e-01 | 2.972e+00 |       nan |      499 |        9 |
+|  396 |       nan |       nan | 1.324e+00 | 5.917e-01 | 2.954e+00 |       nan |      499 |        9 |
+|  397 |       nan |       nan | 1.325e+00 | 5.829e-01 | 2.966e+00 |       nan |      499 |        9 |
+|  398 |       nan |       nan | 1.330e+00 | 5.851e-01 | 2.944e+00 |       nan |      499 |        9 |
+|  399 |       nan |       nan | 1.327e+00 | 6.560e-01 | 2.920e+00 |       nan |      499 |        9 |
+|  400 |       nan |       nan | 1.338e+00 | 5.888e-01 | 3.000e+00 |       nan |      499 |        9 |
+|  401 |       nan |       nan | 1.341e+00 | 6.141e-01 | 2.894e+00 |       nan |      499 |        9 |
+|  402 |       nan |       nan | 1.303e+00 | 5.843e-01 | 2.887e+00 |       nan |      499 |        9 |
+|  403 |       nan |       nan | 1.311e+00 | 5.756e-01 | 2.905e+00 |       nan |      499 |        9 |
+|  404 |       nan |       nan | 1.325e+00 | 5.947e-01 | 2.902e+00 |       nan |      499 |        9 |
+|  405 |       nan |       nan | 1.340e+00 | 5.804e-01 | 2.965e+00 |       nan |      499 |        9 |
+|  406 |       nan |       nan | 1.345e+00 | 5.730e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  407 |       nan |       nan | 1.307e+00 | 5.794e-01 | 2.886e+00 |       nan |      499 |        9 |
+|  408 |       nan |       nan | 1.306e+00 | 5.885e-01 | 2.898e+00 |       nan |      499 |        9 |
+|  409 |       nan |       nan | 1.310e+00 | 5.639e-01 | 2.882e+00 |       nan |      499 |        9 |
+|  410 |       nan |       nan | 1.275e+00 | 5.900e-01 | 2.859e+00 |       nan |      499 |        9 |
+|  411 |       nan |       nan | 1.267e+00 | 5.576e-01 | 2.883e+00 |       nan |      499 |        9 |
+|  412 |       nan |       nan | 1.290e+00 | 6.074e-01 | 2.875e+00 |       nan |      499 |        9 |
+|  413 |       nan |       nan | 1.288e+00 | 5.679e-01 | 2.889e+00 |       nan |      499 |        9 |
+|  414 |       nan |       nan | 1.287e+00 | 5.615e-01 | 2.909e+00 |       nan |      499 |        9 |
+|  415 |       nan |       nan | 1.290e+00 | 5.882e-01 | 2.855e+00 |       nan |      499 |        9 |
+|  416 |       nan |       nan | 1.293e+00 | 5.650e-01 | 2.648e+00 |       nan |      499 |        9 |
+|  417 |       nan |       nan | 1.037e+00 | 5.693e-01 | 2.869e+00 |       nan |      499 |        9 |
+|  418 |       nan |       nan | 1.290e+00 | 5.822e-01 | 2.835e+00 |       nan |      499 |        9 |
+|  419 |       nan |       nan | 1.295e+00 | 5.625e-01 | 2.827e+00 |       nan |      499 |        9 |
+|  420 |       nan |       nan | 1.213e+00 | 5.782e-01 | 2.842e+00 |       nan |      499 |        9 |
+|  421 |       nan |       nan | 1.291e+00 | 5.759e-01 | 2.883e+00 |       nan |      499 |        9 |
+|  422 |       nan |       nan | 1.301e+00 | 5.743e-01 | 2.867e+00 |       nan |      499 |        9 |
+|  423 |       nan |       nan | 1.282e+00 | 5.652e-01 | 2.863e+00 |       nan |      499 |        9 |
+|  424 |       nan |       nan | 1.315e+00 | 5.636e-01 | 2.846e+00 |       nan |      499 |        9 |
+|  425 |       nan |       nan | 1.292e+00 | 5.836e-01 | 2.863e+00 |       nan |      499 |        9 |
+|  426 |       nan |       nan | 1.304e+00 | 5.624e-01 | 2.886e+00 |       nan |      499 |        9 |
+|  427 |       nan |       nan | 1.301e+00 | 5.798e-01 | 2.902e+00 |       nan |      499 |        9 |
+|  428 |       nan |       nan | 1.330e+00 | 5.820e-01 | 2.877e+00 |       nan |      499 |        9 |
+|  429 |       nan |       nan | 1.297e+00 | 5.732e-01 | 2.781e+00 |       nan |      499 |        9 |
+|  430 |       nan |       nan | 1.311e+00 | 5.681e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  431 |       nan |       nan | 1.294e+00 | 5.834e-01 | 2.853e+00 |       nan |      499 |        9 |
+|  432 |       nan |       nan | 1.300e+00 | 5.900e-01 | 2.855e+00 |       nan |      499 |        9 |
+|  433 |       nan |       nan | 1.310e+00 | 5.729e-01 | 2.860e+00 |       nan |      499 |        9 |
+|  434 |       nan |       nan | 1.306e+00 | 5.678e-01 | 2.903e+00 |       nan |      499 |        9 |
+|  435 |       nan |       nan | 1.301e+00 | 5.696e-01 | 2.865e+00 |       nan |      499 |        9 |
+|  436 |       nan |       nan | 1.293e+00 | 5.550e-01 | 3.743e+00 |       nan |      499 |        9 |
+|  437 |       nan |       nan | 1.792e+00 | 7.527e-01 | 5.074e+00 |       nan |      499 |        9 |
+|  438 |       nan |       nan | 2.177e+00 | 8.866e-01 | 5.937e+00 |       nan |      499 |        9 |
+|  439 |       nan |       nan | 2.682e+00 | 7.763e-01 | 4.598e+00 |       nan |      499 |        9 |
+|  440 |       nan |       nan | 2.030e+00 | 6.587e-01 | 4.763e+00 |       nan |      499 |        9 |
+|  441 |       nan |       nan | 2.220e+00 | 7.265e-01 | 5.956e+00 |       nan |      499 |        9 |
+|  442 |       nan |       nan | 2.815e+00 | 6.186e-01 | 6.222e+00 |       nan |      499 |        9 |
+|  443 |       nan |       nan | 2.835e+00 | 6.456e-01 | 6.288e+00 |       nan |      499 |        9 |
+|  444 |       nan |       nan | 2.663e+00 | 8.096e-01 | 5.886e+00 |       nan |      499 |        9 |
+|  445 |       nan |       nan | 2.665e+00 | 6.477e-01 | 5.954e+00 |       nan |      499 |        9 |
+|  446 |       nan |       nan | 2.791e+00 | 6.361e-01 | 5.976e+00 |       nan |      499 |        9 |
+|  447 |       nan |       nan | 2.770e+00 | 6.258e-01 | 5.581e+00 |       nan |      499 |        9 |
+|  448 |       nan |       nan | 2.546e+00 | 6.180e-01 | 5.754e+00 |       nan |      499 |        9 |
+|  449 |       nan |       nan | 2.557e+00 | 6.236e-01 | 5.625e+00 |       nan |      499 |        9 |
+|  450 |       nan |       nan | 2.511e+00 | 6.435e-01 | 5.699e+00 |       nan |      499 |        9 |
+|  451 |       nan |       nan | 2.638e+00 | 6.248e-01 | 4.801e+00 |       nan |      499 |        9 |
+|  452 |       nan |       nan | 1.700e+00 | 6.304e-01 | 4.445e+00 |       nan |      499 |        9 |
+|  453 |       nan |       nan | 1.838e+00 | 6.100e-01 | 3.972e+00 |       nan |      499 |        9 |
+|  454 |       nan |       nan | 1.750e+00 | 6.290e-01 | 4.025e+00 |       nan |      499 |        9 |
+|  455 |       nan |       nan | 2.091e+00 | 6.584e-01 | 3.872e+00 |       nan |      499 |        9 |
+|  456 |       nan |       nan | 2.100e+00 | 6.432e-01 | 3.527e+00 |       nan |      499 |        9 |
+|  457 |       nan |       nan | 1.638e+00 | 5.934e-01 | 3.467e+00 |       nan |      499 |        9 |
+|  458 |       nan |       nan | 1.741e+00 | 6.226e-01 | 3.458e+00 |       nan |      499 |        9 |
+|  459 |       nan |       nan | 1.429e+00 | 6.133e-01 | 3.308e+00 |       nan |      499 |        9 |
+|  460 |       nan |       nan | 1.463e+00 | 5.969e-01 | 3.288e+00 |       nan |      499 |        9 |
+|  461 |       nan |       nan | 1.497e+00 | 5.998e-01 | 3.256e+00 |       nan |      499 |        9 |
+|  462 |       nan |       nan | 1.441e+00 | 6.201e-01 | 3.219e+00 |       nan |      499 |        9 |
+|  463 |       nan |       nan | 1.420e+00 | 5.968e-01 | 3.187e+00 |       nan |      499 |        9 |
+|  464 |       nan |       nan | 1.521e+00 | 5.883e-01 | 3.340e+00 |       nan |      499 |        9 |
+|  465 |       nan |       nan | 1.485e+00 | 6.008e-01 | 3.768e+00 |       nan |      499 |        9 |
+|  466 |       nan |       nan | 1.545e+00 | 6.173e-01 | 3.365e+00 |       nan |      499 |        9 |
+|  467 |       nan |       nan | 1.467e+00 | 6.088e-01 | 3.249e+00 |       nan |      499 |        9 |
+|  468 |       nan |       nan | 1.475e+00 | 6.086e-01 | 3.155e+00 |       nan |      499 |        9 |
+|  469 |       nan |       nan | 1.436e+00 | 6.191e-01 | 3.319e+00 |       nan |      499 |        9 |
+|  470 |       nan |       nan | 1.421e+00 | 5.997e-01 | 3.258e+00 |       nan |      499 |        9 |
+|  471 |       nan |       nan | 1.382e+00 | 5.923e-01 | 3.103e+00 |       nan |      499 |        9 |
+|  472 |       nan |       nan | 1.417e+00 | 5.910e-01 | 3.173e+00 |       nan |      499 |        9 |
+|  473 |       nan |       nan | 1.444e+00 | 5.834e-01 | 3.022e+00 |       nan |      499 |        9 |
+|  474 |       nan |       nan | 1.355e+00 | 5.769e-01 | 3.020e+00 |       nan |      499 |        9 |
+|  475 |       nan |       nan | 1.353e+00 | 5.956e-01 | 3.077e+00 |       nan |      499 |        9 |
+|  476 |       nan |       nan | 1.373e+00 | 5.865e-01 | 3.258e+00 |       nan |      499 |        9 |
+|  477 |       nan |       nan | 1.981e+00 | 5.948e-01 | 3.627e+00 |       nan |      499 |        9 |
+|  478 |       nan |       nan | 1.499e+00 | 6.089e-01 | 3.082e+00 |       nan |      499 |        9 |
+|  479 |       nan |       nan | 1.554e+00 | 6.025e-01 | 3.659e+00 |       nan |      499 |        9 |
+|  480 |       nan |       nan | 1.478e+00 | 6.353e-01 | 3.678e+00 |       nan |      499 |        9 |
+|  481 |       nan |       nan | 1.378e+00 | 5.924e-01 | 3.075e+00 |       nan |      499 |        9 |
+|  482 |       nan |       nan | 1.402e+00 | 5.890e-01 | 3.196e+00 |       nan |      499 |        9 |
+|  483 |       nan |       nan | 1.417e+00 | 6.750e-01 | 3.173e+00 |       nan |      499 |        9 |
+|  484 |       nan |       nan | 1.396e+00 | 6.232e-01 | 3.259e+00 |       nan |      499 |        9 |
+|  485 |       nan |       nan | 1.375e+00 | 6.148e-01 | 2.990e+00 |       nan |      499 |        9 |
+|  486 |       nan |       nan | 1.364e+00 | 6.088e-01 | 3.017e+00 |       nan |      499 |        9 |
+|  487 |       nan |       nan | 1.390e+00 | 5.852e-01 | 2.952e+00 |       nan |      499 |        9 |
+|  488 |       nan |       nan | 1.362e+00 | 6.271e-01 | 2.974e+00 |       nan |      499 |        9 |
+|  489 |       nan |       nan | 1.348e+00 | 5.897e-01 | 2.978e+00 |       nan |      499 |        9 |
+|  490 |       nan |       nan | 1.354e+00 | 5.783e-01 | 2.915e+00 |       nan |      499 |        9 |
+|  491 |       nan |       nan | 1.324e+00 | 5.713e-01 | 2.942e+00 |       nan |      499 |        9 |
+|  492 |       nan |       nan | 1.336e+00 | 5.889e-01 | 2.959e+00 |       nan |      499 |        9 |
+|  493 |       nan |       nan | 1.309e+00 | 5.642e-01 | 2.927e+00 |       nan |      499 |        9 |
+|  494 |       nan |       nan | 1.296e+00 | 6.139e-01 | 2.944e+00 |       nan |      499 |        9 |
+|  495 |       nan |       nan | 1.320e+00 | 6.491e-01 | 2.878e+00 |       nan |      499 |        9 |
+|  496 |       nan |       nan | 1.323e+00 | 5.725e-01 | 2.932e+00 |       nan |      499 |        9 |
+|  497 |       nan |       nan | 1.269e+00 | 5.587e-01 | 2.924e+00 |       nan |      499 |        9 |
+|  498 |       nan |       nan | 1.334e+00 | 5.625e-01 | 2.899e+00 |       nan |      499 |        9 |
+|  499 |       nan |       nan | 1.325e+00 | 5.732e-01 | 2.882e+00 |       nan |      499 |        9 |
+|  500 |       nan |       nan | 1.296e+00 | 6.428e-01 | 2.907e+00 |       nan |      499 |        9 |
+|  501 |       nan |       nan | 1.311e+00 | 5.636e-01 | 2.919e+00 |       nan |      499 |        9 |
+|  502 |       nan |       nan | 1.223e+00 | 5.655e-01 | 3.045e+00 |       nan |      499 |        9 |
+|  503 |       nan |       nan | 1.375e+00 | 5.930e-01 | 3.065e+00 |       nan |      499 |        9 |
+|  504 |       nan |       nan | 1.381e+00 | 5.877e-01 | 3.035e+00 |       nan |      499 |        9 |
+|  505 |       nan |       nan | 1.387e+00 | 5.793e-01 | 3.039e+00 |       nan |      499 |        9 |
+|  506 |       nan |       nan | 1.369e+00 | 5.873e-01 | 3.223e+00 |       nan |      499 |        9 |
+|  507 |       nan |       nan | 1.441e+00 | 6.122e-01 | 3.137e+00 |       nan |      499 |        9 |
+|  508 |       nan |       nan | 1.421e+00 | 6.093e-01 | 3.160e+00 |       nan |      499 |        9 |
+|  509 |       nan |       nan | 1.430e+00 | 6.091e-01 | 3.117e+00 |       nan |      499 |        9 |
+|  510 |       nan |       nan | 1.379e+00 | 6.333e-01 | 3.124e+00 |       nan |      499 |        9 |
+|  511 |       nan |       nan | 1.411e+00 | 6.060e-01 | 3.128e+00 |       nan |      499 |        9 |
+|  512 |       nan |       nan | 1.420e+00 | 6.198e-01 | 3.217e+00 |       nan |      499 |        9 |
+|  513 |       nan |       nan | 1.551e+00 | 6.350e-01 | 3.350e+00 |       nan |      499 |        9 |
+|  514 |       nan |       nan | 1.546e+00 | 6.135e-01 | 3.418e+00 |       nan |      499 |        9 |
+|  515 |       nan |       nan | 1.510e+00 | 6.065e-01 | 3.237e+00 |       nan |      499 |        9 |
+|  516 |       nan |       nan | 1.425e+00 | 6.204e-01 | 3.147e+00 |       nan |      499 |        9 |
+|  517 |       nan |       nan | 1.419e+00 | 5.916e-01 | 3.178e+00 |       nan |      499 |        9 |
+|  518 |       nan |       nan | 1.468e+00 | 6.406e-01 | 3.149e+00 |       nan |      499 |        9 |
+|  519 |       nan |       nan | 1.407e+00 | 6.331e-01 | 3.132e+00 |       nan |      499 |        9 |
+|  520 |       nan |       nan | 1.423e+00 | 6.100e-01 | 3.116e+00 |       nan |      499 |        9 |
+|  521 |       nan |       nan | 1.366e+00 | 6.134e-01 | 3.217e+00 |       nan |      499 |        9 |
+|  522 |       nan |       nan | 1.421e+00 | 6.059e-01 | 3.106e+00 |       nan |      499 |        9 |
+|  523 |       nan |       nan | 1.407e+00 | 6.035e-01 | 3.116e+00 |       nan |      499 |        9 |
+|  524 |       nan |       nan | 1.372e+00 | 6.467e-01 | 3.132e+00 |       nan |      499 |        9 |
+|  525 |       nan |       nan | 1.407e+00 | 6.429e-01 | 3.198e+00 |       nan |      499 |        9 |
+|  526 |       nan |       nan | 1.403e+00 | 6.066e-01 | 3.158e+00 |       nan |      499 |        9 |
+|  527 |       nan |       nan | 1.413e+00 | 6.197e-01 | 3.059e+00 |       nan |      499 |        9 |
+|  528 |       nan |       nan | 1.380e+00 | 6.096e-01 | 3.112e+00 |       nan |      499 |        9 |
+|  529 |       nan |       nan | 1.399e+00 | 6.063e-01 | 3.085e+00 |       nan |      499 |        9 |
+|  530 |       nan |       nan | 1.399e+00 | 6.148e-01 | 3.133e+00 |       nan |      499 |        9 |
+|  531 |       nan |       nan | 1.418e+00 | 6.604e-01 | 3.081e+00 |       nan |      499 |        9 |
+|  532 |       nan |       nan | 1.384e+00 | 5.923e-01 | 3.073e+00 |       nan |      499 |        9 |
+|  533 |       nan |       nan | 1.378e+00 | 6.008e-01 | 3.107e+00 |       nan |      499 |        9 |
+|  534 |       nan |       nan | 1.407e+00 | 6.271e-01 | 3.080e+00 |       nan |      499 |        9 |
+|  535 |       nan |       nan | 1.369e+00 | 5.952e-01 | 3.064e+00 |       nan |      499 |        9 |
+|  536 |       nan |       nan | 1.363e+00 | 5.888e-01 | 3.030e+00 |       nan |      499 |        9 |
+|  537 |       nan |       nan | 1.355e+00 | 5.937e-01 | 3.000e+00 |       nan |      499 |        9 |
+|  538 |       nan |       nan | 1.354e+00 | 5.948e-01 | 2.981e+00 |       nan |      499 |        9 |
+|  539 |       nan |       nan | 1.352e+00 | 6.191e-01 | 3.057e+00 |       nan |      499 |        9 |
+|  540 |       nan |       nan | 1.390e+00 | 5.898e-01 | 3.040e+00 |       nan |      499 |        9 |
+|  541 |       nan |       nan | 1.366e+00 | 5.944e-01 | 3.042e+00 |       nan |      499 |        9 |
+|  542 |       nan |       nan | 1.385e+00 | 6.059e-01 | 3.088e+00 |       nan |      499 |        9 |
+|  543 |       nan |       nan | 1.381e+00 | 6.096e-01 | 3.066e+00 |       nan |      499 |        9 |
+|  544 |       nan |       nan | 1.366e+00 | 5.880e-01 | 2.993e+00 |       nan |      499 |        9 |
+|  545 |       nan |       nan | 1.347e+00 | 5.883e-01 | 3.034e+00 |       nan |      499 |        9 |
+|  546 |       nan |       nan | 1.377e+00 | 5.793e-01 | 3.020e+00 |       nan |      499 |        9 |
+|  547 |       nan |       nan | 1.364e+00 | 5.947e-01 | 3.034e+00 |       nan |      499 |        9 |
+|  548 |       nan |       nan | 1.360e+00 | 6.087e-01 | 3.024e+00 |       nan |      499 |        9 |
+|  549 |       nan |       nan | 1.372e+00 | 5.897e-01 | 3.055e+00 |       nan |      499 |        9 |
+|  550 |       nan |       nan | 1.349e+00 | 5.845e-01 | 3.020e+00 |       nan |      499 |        9 |
+|  551 |       nan |       nan | 1.332e+00 | 6.050e-01 | 2.963e+00 |       nan |      499 |        9 |
+|  552 |       nan |       nan | 1.317e+00 | 5.891e-01 | 2.811e+00 |       nan |      499 |        9 |
+|  553 |       nan |       nan | 1.216e+00 | 6.054e-01 | 2.896e+00 |       nan |      499 |        9 |
+|  554 |       nan |       nan | 1.311e+00 | 6.278e-01 | 2.955e+00 |       nan |      499 |        9 |
+|  555 |       nan |       nan | 1.304e+00 | 5.791e-01 | 2.932e+00 |       nan |      499 |        9 |
+|  556 |       nan |       nan | 1.330e+00 | 5.790e-01 | 2.888e+00 |       nan |      499 |        9 |
+|  557 |       nan |       nan | 1.320e+00 | 5.959e-01 | 2.917e+00 |       nan |      499 |        9 |
+|  558 |       nan |       nan | 1.366e+00 | 6.080e-01 | 2.910e+00 |       nan |      499 |        9 |
+|  559 |       nan |       nan | 1.334e+00 | 5.794e-01 | 2.938e+00 |       nan |      499 |        9 |
+|  560 |       nan |       nan | 1.312e+00 | 5.868e-01 | 2.823e+00 |       nan |      499 |        9 |
+|  561 |       nan |       nan | 1.312e+00 | 5.846e-01 | 2.897e+00 |       nan |      499 |        9 |
+|  562 |       nan |       nan | 1.329e+00 | 5.866e-01 | 2.933e+00 |       nan |      499 |        9 |
+|  563 |       nan |       nan | 1.292e+00 | 5.928e-01 | 2.236e+00 |       nan |      499 |        9 |
+|  564 |       nan |       nan | 1.279e+00 | 5.940e-01 | 1.279e+00 |       nan |      499 |        9 |
+|  565 |       nan |       nan | 1.324e+00 | 5.951e-01 | 1.694e+00 |       nan |      499 |        9 |
+|  566 |       nan |       nan | 2.712e-01 | 5.718e-01 | 2.285e+00 |       nan |      499 |        9 |
+|  567 |       nan |       nan | 1.217e+00 | 5.763e-01 | 4.140e+00 |       nan |      499 |        9 |
+|  568 |       nan |       nan | 2.262e+00 | 6.061e-01 | 4.354e+00 |       nan |      499 |        9 |
+|  569 |       nan |       nan | 1.365e+00 | 6.060e-01 | 4.075e+00 |       nan |      499 |        9 |
+|  570 |       nan |       nan | 1.999e+00 | 6.052e-01 | 3.833e+00 |       nan |      499 |        9 |
+|  571 |       nan |       nan | 1.391e+00 | 6.101e-01 | 4.290e+00 |       nan |      499 |        9 |
+|  572 |       nan |       nan | 1.783e+00 | 6.676e-01 | 3.992e+00 |       nan |      499 |        9 |
+|  573 |       nan |       nan | 1.487e+00 | 6.273e-01 | 3.323e+00 |       nan |      499 |        9 |
+|  574 |       nan |       nan | 1.977e+00 | 6.354e-01 | 3.597e+00 |       nan |      499 |        9 |
+|  575 |       nan |       nan | 1.517e+00 | 6.062e-01 | 3.995e+00 |       nan |      499 |        9 |
+|  576 |       nan |       nan | 2.045e+00 | 6.543e-01 | 5.711e+00 |       nan |      499 |        9 |
+|  577 |       nan |       nan | 2.693e+00 | 6.335e-01 | 5.628e+00 |       nan |      499 |        9 |
+|  578 |       nan |       nan | 2.523e+00 | 1.071e+00 | 5.805e+00 |       nan |      499 |        9 |
+|  579 |       nan |       nan | 2.637e+00 | 6.139e-01 | 5.854e+00 |       nan |      499 |        9 |
+|  580 |       nan |       nan | 2.692e+00 | 6.625e-01 | 6.936e+00 |       nan |      499 |        9 |
+|  581 |       nan |       nan | 4.531e+00 | 6.741e-01 | 9.458e+00 |       nan |      499 |        9 |
+|  582 |       nan |       nan | 4.088e+00 | 6.355e-01 | 9.235e+00 |       nan |      499 |        9 |
+|  583 |       nan |       nan | 4.473e+00 | 7.015e-01 | 8.836e+00 |       nan |      499 |        9 |
+|  584 |       nan |       nan | 4.202e+00 | 6.275e-01 | 8.690e+00 |       nan |      499 |        9 |
+|  585 |       nan |       nan | 3.922e+00 | 1.110e+00 | 8.489e+00 |       nan |      499 |        9 |
+|  586 |       nan |       nan | 3.878e+00 | 1.040e+00 | 8.570e+00 |       nan |      499 |        9 |
+|  587 |       nan |       nan | 3.826e+00 | 1.034e+00 | 8.915e+00 |       nan |      499 |        9 |
+|  588 |       nan |       nan | 3.809e+00 | 6.376e-01 | 8.498e+00 |       nan |      499 |        9 |
+|  589 |       nan |       nan | 3.799e+00 | 7.130e-01 | 6.798e+00 |       nan |      499 |        9 |
+|  590 |       nan |       nan | 2.788e+00 | 1.008e+00 | 6.065e+00 |       nan |      499 |        9 |
+|  591 |       nan |       nan | 2.802e+00 | 1.043e+00 | 6.092e+00 |       nan |      499 |        9 |
+|  592 |       nan |       nan | 2.737e+00 | 6.280e-01 | 4.116e+00 |       nan |      499 |        9 |
+|  593 |       nan |       nan | 1.612e+00 | 6.391e-01 | 3.920e+00 |       nan |      499 |        9 |
+|  594 |       nan |       nan | 1.819e+00 | 6.665e-01 | 3.296e+00 |       nan |      499 |        9 |
+|  595 |       nan |       nan | 1.503e+00 | 6.188e-01 | 3.243e+00 |       nan |      499 |        9 |
+|  596 |       nan |       nan | 1.412e+00 | 6.473e-01 | 3.517e+00 |       nan |      499 |        9 |
+|  597 |       nan |       nan | 1.402e+00 | 6.042e-01 | 3.178e+00 |       nan |      499 |        9 |
+|  598 |       nan |       nan | 1.379e+00 | 6.222e-01 | 3.746e+00 |       nan |      499 |        9 |
+|  599 |       nan |       nan | 1.517e+00 | 7.025e-01 | 3.340e+00 |       nan |      499 |        9 |
+|  600 |       nan |       nan | 1.379e+00 | 6.066e-01 | 5.047e+00 |       nan |      499 |        9 |
+|  601 |       nan |       nan | 2.705e+00 | 8.702e-01 | 5.530e+00 |       nan |      499 |        9 |
+|  602 |       nan |       nan | 1.352e+00 | 5.918e-01 | 2.937e+00 |       nan |      499 |        9 |
+|  603 |       nan |       nan | 1.314e+00 | 5.891e-01 | 2.965e+00 |       nan |      499 |        9 |
+|  604 |       nan |       nan | 1.318e+00 | 6.035e-01 | 2.872e+00 |       nan |      499 |        9 |
+|  605 |       nan |       nan | 1.322e+00 | 6.226e-01 | 3.016e+00 |       nan |      499 |        9 |
+|  606 |       nan |       nan | 1.340e+00 | 6.713e-01 | 5.783e+00 |       nan |      499 |        9 |
+|  607 |       nan |       nan | 2.482e+00 | 8.256e-01 | 4.853e+00 |       nan |      499 |        9 |
+|  608 |       nan |       nan | 2.367e+00 | 6.741e-01 | 3.088e+00 |       nan |      499 |        9 |
+|  609 |       nan |       nan | 1.315e+00 | 6.018e-01 | 4.931e+00 |       nan |      499 |        9 |
+|  610 |       nan |       nan | 2.201e+00 | 1.030e+00 | 4.919e+00 |       nan |      499 |        9 |
+|  611 |       nan |       nan | 2.248e+00 | 8.129e-01 | 3.029e+00 |       nan |      499 |        9 |
+|  612 |       nan |       nan | 1.275e+00 | 5.854e-01 | 1.285e+00 |       nan |      499 |        9 |
+|  613 |       nan |       nan | 5.014e-01 | 5.730e-01 | 1.804e+00 |       nan |      499 |        9 |
+|  614 |       nan |       nan | 8.283e-01 | 6.091e-01 | 3.329e+00 |       nan |      499 |        9 |
+|  615 |       nan |       nan | 1.634e+00 | 5.982e-01 | 4.499e+00 |       nan |      499 |        9 |
+|  616 |       nan |       nan | 1.699e+00 | 6.533e-01 | 3.640e+00 |       nan |      499 |        9 |
+|  617 |       nan |       nan | 1.631e+00 | 6.283e-01 | 3.471e+00 |       nan |      499 |        9 |
+|  618 |       nan |       nan | 1.606e+00 | 6.226e-01 | 3.332e+00 |       nan |      499 |        9 |
+|  619 |       nan |       nan | 1.530e+00 | 6.096e-01 | 3.465e+00 |       nan |      499 |        9 |
+|  620 |       nan |       nan | 1.467e+00 | 6.430e-01 | 3.365e+00 |       nan |      499 |        9 |
+|  621 |       nan |       nan | 1.464e+00 | 6.111e-01 | 3.453e+00 |       nan |      499 |        9 |
+|  622 |       nan |       nan | 1.512e+00 | 6.072e-01 | 3.403e+00 |       nan |      499 |        9 |
+|  623 |       nan |       nan | 1.515e+00 | 6.802e-01 | 3.437e+00 |       nan |      499 |        9 |
+|  624 |       nan |       nan | 1.709e+00 | 9.737e-01 | 3.726e+00 |       nan |      499 |        9 |
+|  625 |       nan |       nan | 1.477e+00 | 6.245e-01 | 3.356e+00 |       nan |      499 |        9 |
+|  626 |       nan |       nan | 1.544e+00 | 6.259e-01 | 3.326e+00 |       nan |      499 |        9 |
+|  627 |       nan |       nan | 1.542e+00 | 6.144e-01 | 3.251e+00 |       nan |      499 |        9 |
+|  628 |       nan |       nan | 1.542e+00 | 7.494e-01 | 3.302e+00 |       nan |      499 |        9 |
+|  629 |       nan |       nan | 1.561e+00 | 6.184e-01 | 3.429e+00 |       nan |      499 |        9 |
+|  630 |       nan |       nan | 1.830e+00 | 6.070e-01 | 3.346e+00 |       nan |      499 |        9 |
+|  631 |       nan |       nan | 1.481e+00 | 6.683e-01 | 3.246e+00 |       nan |      499 |        9 |
+|  632 |       nan |       nan | 1.499e+00 | 6.082e-01 | 3.399e+00 |       nan |      499 |        9 |
+|  633 |       nan |       nan | 1.621e+00 | 6.208e-01 | 3.651e+00 |       nan |      499 |        9 |
+|  634 |       nan |       nan | 1.705e+00 | 6.285e-01 | 3.350e+00 |       nan |      499 |        9 |
+|  635 |       nan |       nan | 1.654e+00 | 1.021e+00 | 4.623e+00 |       nan |      499 |        9 |
+|  636 |       nan |       nan | 1.728e+00 | 6.582e-01 | 4.106e+00 |       nan |      499 |        9 |
+|  637 |       nan |       nan | 1.497e+00 | 6.331e-01 | 3.526e+00 |       nan |      499 |        9 |
+|  638 |       nan |       nan | 2.044e+00 | 6.716e-01 | 3.732e+00 |       nan |      499 |        9 |
+|  639 |       nan |       nan | 1.671e+00 | 6.055e-01 | 3.329e+00 |       nan |      499 |        9 |
+|  640 |       nan |       nan | 1.495e+00 | 8.284e-01 | 3.767e+00 |       nan |      499 |        9 |
+|  641 |       nan |       nan | 1.514e+00 | 7.279e-01 | 3.322e+00 |       nan |      499 |        9 |
+|  642 |       nan |       nan | 1.516e+00 | 6.172e-01 | 3.538e+00 |       nan |      499 |        9 |
+|  643 |       nan |       nan | 1.514e+00 | 7.402e-01 | 3.747e+00 |       nan |      499 |        9 |
+|  644 |       nan |       nan | 1.681e+00 | 6.034e-01 | 3.308e+00 |       nan |      499 |        9 |
+|  645 |       nan |       nan | 1.559e+00 | 6.097e-01 | 3.710e+00 |       nan |      499 |        9 |
+|  646 |       nan |       nan | 1.719e+00 | 6.108e-01 | 3.495e+00 |       nan |      499 |        9 |
+|  647 |       nan |       nan | 1.879e+00 | 6.033e-01 | 3.444e+00 |       nan |      499 |        9 |
+|  648 |       nan |       nan | 1.515e+00 | 6.525e-01 | 3.915e+00 |       nan |      499 |        9 |
+|  649 |       nan |       nan | 1.518e+00 | 6.024e-01 | 3.463e+00 |       nan |      499 |        9 |
+|  650 |       nan |       nan | 1.484e+00 | 6.553e-01 | 3.320e+00 |       nan |      499 |        9 |
+|  651 |       nan |       nan | 1.811e+00 | 7.002e-01 | 4.071e+00 |       nan |      499 |        9 |
+|  652 |       nan |       nan | 1.745e+00 | 6.358e-01 | 4.380e+00 |       nan |      499 |        9 |
+|  653 |       nan |       nan | 2.009e+00 | 6.990e-01 | 4.125e+00 |       nan |      499 |        9 |
+|  654 |       nan |       nan | 1.473e+00 | 6.279e-01 | 3.778e+00 |       nan |      499 |        9 |
+|  655 |       nan |       nan | 1.449e+00 | 6.883e-01 | 4.306e+00 |       nan |      499 |        9 |
+|  656 |       nan |       nan | 2.025e+00 | 6.163e-01 | 4.661e+00 |       nan |      499 |        9 |
+|  657 |       nan |       nan | 1.877e+00 | 6.234e-01 | 3.211e+00 |       nan |      499 |        9 |
+|  658 |       nan |       nan | 1.911e+00 | 6.036e-01 | 3.944e+00 |       nan |      499 |        9 |
+|  659 |       nan |       nan | 1.700e+00 | 6.286e-01 | 4.798e+00 |       nan |      499 |        9 |
+|  660 |       nan |       nan | 1.776e+00 | 6.247e-01 | 3.250e+00 |       nan |      499 |        9 |
+|  661 |       nan |       nan | 1.569e+00 | 6.082e-01 | 3.994e+00 |       nan |      499 |        9 |
+|  662 |       nan |       nan | 1.480e+00 | 6.226e-01 | 3.432e+00 |       nan |      499 |        9 |
+|  663 |       nan |       nan | 1.549e+00 | 6.210e-01 | 3.711e+00 |       nan |      499 |        9 |
+|  664 |       nan |       nan | 1.444e+00 | 6.150e-01 | 3.942e+00 |       nan |      499 |        9 |
+|  665 |       nan |       nan | 1.703e+00 | 6.316e-01 | 3.666e+00 |       nan |      499 |        9 |
+|  666 |       nan |       nan | 1.924e+00 | 6.118e-01 | 3.358e+00 |       nan |      499 |        9 |
+|  667 |       nan |       nan | 1.534e+00 | 6.246e-01 | 3.502e+00 |       nan |      499 |        9 |
+|  668 |       nan |       nan | 1.454e+00 | 6.187e-01 | 3.215e+00 |       nan |      499 |        9 |
+|  669 |       nan |       nan | 1.603e+00 | 6.012e-01 | 3.323e+00 |       nan |      499 |        9 |
+|  670 |       nan |       nan | 1.632e+00 | 6.484e-01 | 3.876e+00 |       nan |      499 |        9 |
+|  671 |       nan |       nan | 1.409e+00 | 6.211e-01 | 3.280e+00 |       nan |      499 |        9 |
+|  672 |       nan |       nan | 1.506e+00 | 6.086e-01 | 3.532e+00 |       nan |      499 |        9 |
+|  673 |       nan |       nan | 1.972e+00 | 6.092e-01 | 3.623e+00 |       nan |      499 |        9 |
+|  674 |       nan |       nan | 1.782e+00 | 6.217e-01 | 3.444e+00 |       nan |      499 |        9 |
+|  675 |       nan |       nan | 1.712e+00 | 6.549e-01 | 3.847e+00 |       nan |      499 |        9 |
+|  676 |       nan |       nan | 1.583e+00 | 6.144e-01 | 3.856e+00 |       nan |      499 |        9 |
+|  677 |       nan |       nan | 1.455e+00 | 6.076e-01 | 3.375e+00 |       nan |      499 |        9 |
+|  678 |       nan |       nan | 1.574e+00 | 6.282e-01 | 3.367e+00 |       nan |      499 |        9 |
+|  679 |       nan |       nan | 1.678e+00 | 6.184e-01 | 3.523e+00 |       nan |      499 |        9 |
+|  680 |       nan |       nan | 1.469e+00 | 6.266e-01 | 4.395e+00 |       nan |      499 |        9 |
+|  681 |       nan |       nan | 1.639e+00 | 6.319e-01 | 3.557e+00 |       nan |      499 |        9 |
+|  682 |       nan |       nan | 1.650e+00 | 6.527e-01 | 3.636e+00 |       nan |      499 |        9 |
+|  683 |       nan |       nan | 1.483e+00 | 6.146e-01 | 3.751e+00 |       nan |      499 |        9 |
+|  684 |       nan |       nan | 1.565e+00 | 6.114e-01 | 3.810e+00 |       nan |      499 |        9 |
+|  685 |       nan |       nan | 1.793e+00 | 6.090e-01 | 4.180e+00 |       nan |      499 |        9 |
+|  686 |       nan |       nan | 1.732e+00 | 6.754e-01 | 3.440e+00 |       nan |      499 |        9 |
+|  687 |       nan |       nan | 1.530e+00 | 9.699e-01 | 3.551e+00 |       nan |      499 |        9 |
+|  688 |       nan |       nan | 1.604e+00 | 6.633e-01 | 4.316e+00 |       nan |      499 |        9 |
+|  689 |       nan |       nan | 1.830e+00 | 6.703e-01 | 4.865e+00 |       nan |      499 |        9 |
+|  690 |       nan |       nan | 2.246e+00 | 6.319e-01 | 3.867e+00 |       nan |      499 |        9 |
+|  691 |       nan |       nan | 1.397e+00 | 6.039e-01 | 3.507e+00 |       nan |      499 |        9 |
+|  692 |       nan |       nan | 1.647e+00 | 6.254e-01 | 4.102e+00 |       nan |      499 |        9 |
+|  693 |       nan |       nan | 1.858e+00 | 6.644e-01 | 4.189e+00 |       nan |      499 |        9 |
+|  694 |       nan |       nan | 1.866e+00 | 6.414e-01 | 4.226e+00 |       nan |      499 |        9 |
+|  695 |       nan |       nan | 1.926e+00 | 6.234e-01 | 3.463e+00 |       nan |      499 |        9 |
+|  696 |       nan |       nan | 1.586e+00 | 6.128e-01 | 4.015e+00 |       nan |      499 |        9 |
+|  697 |       nan |       nan | 1.619e+00 | 6.025e-01 | 3.688e+00 |       nan |      499 |        9 |
+|  698 |       nan |       nan | 1.566e+00 | 6.162e-01 | 3.784e+00 |       nan |      499 |        9 |
+|  699 |       nan |       nan | 2.026e+00 | 6.252e-01 | 4.715e+00 |       nan |      499 |        9 |
+|  700 |       nan |       nan | 2.585e+00 | 7.460e-01 | 6.103e+00 |       nan |      499 |        9 |
+|  701 |       nan |       nan | 2.405e+00 | 6.670e-01 | 8.554e+00 |       nan |      499 |        9 |
+|  702 |       nan |       nan | 3.986e+00 | 9.222e-01 | 8.074e+00 |       nan |      499 |        9 |
+|  703 |       nan |       nan | 3.236e+00 | 8.340e-01 | 7.000e+00 |       nan |      499 |        9 |
+|  704 |       nan |       nan | 3.799e+00 | 1.076e+00 | 7.675e+00 |       nan |      499 |        9 |
+|  705 |       nan |       nan | 4.096e+00 | 6.383e-01 | 9.210e+00 |       nan |      499 |        9 |
+|  706 |       nan |       nan | 4.060e+00 | 7.005e-01 | 7.141e+00 |       nan |      499 |        9 |
+|  707 |       nan |       nan | 3.407e+00 | 1.190e+00 | 9.246e+00 |       nan |      499 |        9 |
+|  708 |       nan |       nan | 4.229e+00 | 6.670e-01 | 9.117e+00 |       nan |      499 |        9 |
+|  709 |       nan |       nan | 3.605e+00 | 8.061e-01 | 4.294e+00 |       nan |      499 |        9 |
+|  710 |       nan |       nan | 1.530e+00 | 6.453e-01 | 3.274e+00 |       nan |      499 |        9 |
+|  711 |       nan |       nan | 1.484e+00 | 8.215e-01 | 3.678e+00 |       nan |      499 |        9 |
+|  712 |       nan |       nan | 1.873e+00 | 6.808e-01 | 3.841e+00 |       nan |      499 |        9 |
+|  713 |       nan |       nan | 1.797e+00 | 6.733e-01 | 3.308e+00 |       nan |      499 |        9 |
+|  714 |       nan |       nan | 1.417e+00 | 6.457e-01 | 3.242e+00 |       nan |      499 |        9 |
+|  715 |       nan |       nan | 1.411e+00 | 6.205e-01 | 3.065e+00 |       nan |      499 |        9 |
+|  716 |       nan |       nan | 1.374e+00 | 6.458e-01 | 3.091e+00 |       nan |      499 |        9 |
+|  717 |       nan |       nan | 1.414e+00 | 6.313e-01 | 3.101e+00 |       nan |      499 |        9 |
+|  718 |       nan |       nan | 1.405e+00 | 6.623e-01 | 3.101e+00 |       nan |      499 |        9 |
+|  719 |       nan |       nan | 1.415e+00 | 6.487e-01 | 3.046e+00 |       nan |      499 |        9 |
+|  720 |       nan |       nan | 1.398e+00 | 6.526e-01 | 3.098e+00 |       nan |      499 |        9 |
+|  721 |       nan |       nan | 1.381e+00 | 6.720e-01 | 3.245e+00 |       nan |      499 |        9 |
+|  722 |       nan |       nan | 1.386e+00 | 6.433e-01 | 3.034e+00 |       nan |      499 |        9 |
+|  723 |       nan |       nan | 1.386e+00 | 6.431e-01 | 3.215e+00 |       nan |      499 |        9 |
+|  724 |       nan |       nan | 1.463e+00 | 7.139e-01 | 3.240e+00 |       nan |      499 |        9 |
+|  725 |       nan |       nan | 1.384e+00 | 6.514e-01 | 3.337e+00 |       nan |      499 |        9 |
+|  726 |       nan |       nan | 1.373e+00 | 6.616e-01 | 3.231e+00 |       nan |      499 |        9 |
+|  727 |       nan |       nan | 1.486e+00 | 7.637e-01 | 3.133e+00 |       nan |      499 |        9 |
+|  728 |       nan |       nan | 1.415e+00 | 6.559e-01 | 3.123e+00 |       nan |      499 |        9 |
+|  729 |       nan |       nan | 1.409e+00 | 6.400e-01 | 3.176e+00 |       nan |      499 |        9 |
+|  730 |       nan |       nan | 1.443e+00 | 6.423e-01 | 3.072e+00 |       nan |      499 |        9 |
+|  731 |       nan |       nan | 1.451e+00 | 6.573e-01 | 3.359e+00 |       nan |      499 |        9 |
+|  732 |       nan |       nan | 1.539e+00 | 6.570e-01 | 3.264e+00 |       nan |      499 |        9 |
+|  733 |       nan |       nan | 1.509e+00 | 6.260e-01 | 3.259e+00 |       nan |      499 |        9 |
+|  734 |       nan |       nan | 1.379e+00 | 6.095e-01 | 3.053e+00 |       nan |      499 |        9 |
+|  735 |       nan |       nan | 1.392e+00 | 5.909e-01 | 3.121e+00 |       nan |      499 |        9 |
+|  736 |       nan |       nan | 1.424e+00 | 6.378e-01 | 3.257e+00 |       nan |      499 |        9 |
+|  737 |       nan |       nan | 1.410e+00 | 6.950e-01 | 3.312e+00 |       nan |      499 |        9 |
+|  738 |       nan |       nan | 1.403e+00 | 6.117e-01 | 3.274e+00 |       nan |      499 |        9 |
+|  739 |       nan |       nan | 1.357e+00 | 6.217e-01 | 3.092e+00 |       nan |      499 |        9 |
+|  740 |       nan |       nan | 1.458e+00 | 5.868e-01 | 3.250e+00 |       nan |      499 |        9 |
+|  741 |       nan |       nan | 1.512e+00 | 6.121e-01 | 3.246e+00 |       nan |      499 |        9 |
+|  742 |       nan |       nan | 1.466e+00 | 5.942e-01 | 3.131e+00 |       nan |      499 |        9 |
+|  743 |       nan |       nan | 1.364e+00 | 6.227e-01 | 3.029e+00 |       nan |      499 |        9 |
+|  744 |       nan |       nan | 1.371e+00 | 6.121e-01 | 3.072e+00 |       nan |      499 |        9 |
+|  745 |       nan |       nan | 1.405e+00 | 5.952e-01 | 3.052e+00 |       nan |      499 |        9 |
+|  746 |       nan |       nan | 1.396e+00 | 5.969e-01 | 3.020e+00 |       nan |      499 |        9 |
+|  747 |       nan |       nan | 1.388e+00 | 5.987e-01 | 3.056e+00 |       nan |      499 |        9 |
+|  748 |       nan |       nan | 1.378e+00 | 6.030e-01 | 3.061e+00 |       nan |      499 |        9 |
+|  749 |       nan |       nan | 1.377e+00 | 5.932e-01 | 3.075e+00 |       nan |      499 |        9 |
+|  750 |       nan |       nan | 1.372e+00 | 5.933e-01 | 3.067e+00 |       nan |      499 |        9 |
+|  751 |       nan |       nan | 1.353e+00 | 5.968e-01 | 3.083e+00 |       nan |      499 |        9 |
+|  752 |       nan |       nan | 1.375e+00 | 5.895e-01 | 3.049e+00 |       nan |      499 |        9 |
+|  753 |       nan |       nan | 1.456e+00 | 6.105e-01 | 3.056e+00 |       nan |      499 |        9 |
+|  754 |       nan |       nan | 1.376e+00 | 5.904e-01 | 3.119e+00 |       nan |      499 |        9 |
+|  755 |       nan |       nan | 1.377e+00 | 5.934e-01 | 3.039e+00 |       nan |      499 |        9 |
+|  756 |       nan |       nan | 1.395e+00 | 5.927e-01 | 3.143e+00 |       nan |      499 |        9 |
+|  757 |       nan |       nan | 1.464e+00 | 5.922e-01 | 3.153e+00 |       nan |      499 |        9 |
+|  758 |       nan |       nan | 1.365e+00 | 6.001e-01 | 3.124e+00 |       nan |      499 |        9 |
+|  759 |       nan |       nan | 1.384e+00 | 6.163e-01 | 3.087e+00 |       nan |      499 |        9 |
+|  760 |       nan |       nan | 1.388e+00 | 5.948e-01 | 3.060e+00 |       nan |      499 |        9 |
+|  761 |       nan |       nan | 1.395e+00 | 5.951e-01 | 3.109e+00 |       nan |      499 |        9 |
+|  762 |       nan |       nan | 1.402e+00 | 6.012e-01 | 3.211e+00 |       nan |      499 |        9 |
+|  763 |       nan |       nan | 1.453e+00 | 6.017e-01 | 3.017e+00 |       nan |      499 |        9 |
+|  764 |       nan |       nan | 1.358e+00 | 5.989e-01 | 3.085e+00 |       nan |      499 |        9 |
+|  765 |       nan |       nan | 1.368e+00 | 6.040e-01 | 3.127e+00 |       nan |      499 |        9 |
+|  766 |       nan |       nan | 1.370e+00 | 5.876e-01 | 3.050e+00 |       nan |      499 |        9 |
+|  767 |       nan |       nan | 1.408e+00 | 5.946e-01 | 3.032e+00 |       nan |      499 |        9 |
+|  768 |       nan |       nan | 1.397e+00 | 6.110e-01 | 3.038e+00 |       nan |      499 |        9 |
+|  769 |       nan |       nan | 1.340e+00 | 6.054e-01 | 3.007e+00 |       nan |      499 |        9 |
+|  770 |       nan |       nan | 1.346e+00 | 6.039e-01 | 3.006e+00 |       nan |      499 |        9 |
+|  771 |       nan |       nan | 1.358e+00 | 5.868e-01 | 3.067e+00 |       nan |      499 |        9 |
+|  772 |       nan |       nan | 1.375e+00 | 5.851e-01 | 3.048e+00 |       nan |      499 |        9 |
+|  773 |       nan |       nan | 1.354e+00 | 5.877e-01 | 3.139e+00 |       nan |      499 |        9 |
+|  774 |       nan |       nan | 1.376e+00 | 5.959e-01 | 3.053e+00 |       nan |      499 |        9 |
+|  775 |       nan |       nan | 1.367e+00 | 6.112e-01 | 3.012e+00 |       nan |      499 |        9 |
+|  776 |       nan |       nan | 1.367e+00 | 5.941e-01 | 3.044e+00 |       nan |      499 |        9 |
+|  777 |       nan |       nan | 1.379e+00 | 6.042e-01 | 3.046e+00 |       nan |      499 |        9 |
+|  778 |       nan |       nan | 1.382e+00 | 6.291e-01 | 3.047e+00 |       nan |      499 |        9 |
+|  779 |       nan |       nan | 1.365e+00 | 6.128e-01 | 3.078e+00 |       nan |      499 |        9 |
+|  780 |       nan |       nan | 1.366e+00 | 5.856e-01 | 3.005e+00 |       nan |      499 |        9 |
+|  781 |       nan |       nan | 1.325e+00 | 5.725e-01 | 2.948e+00 |       nan |      499 |        9 |
+|  782 |       nan |       nan | 1.325e+00 | 5.974e-01 | 2.914e+00 |       nan |      499 |        9 |
+|  783 |       nan |       nan | 1.308e+00 | 5.872e-01 | 2.896e+00 |       nan |      499 |        9 |
+|  784 |       nan |       nan | 1.311e+00 | 5.780e-01 | 2.923e+00 |       nan |      499 |        9 |
+|  785 |       nan |       nan | 1.311e+00 | 5.720e-01 | 2.911e+00 |       nan |      499 |        9 |
+|  786 |       nan |       nan | 1.312e+00 | 5.678e-01 | 2.927e+00 |       nan |      499 |        9 |
+|  787 |       nan |       nan | 1.327e+00 | 5.709e-01 | 2.955e+00 |       nan |      499 |        9 |
+|  788 |       nan |       nan | 1.328e+00 | 5.732e-01 | 2.900e+00 |       nan |      499 |        9 |
+|  789 |       nan |       nan | 1.305e+00 | 5.637e-01 | 2.902e+00 |       nan |      499 |        9 |
+|  790 |       nan |       nan | 1.304e+00 | 5.674e-01 | 2.906e+00 |       nan |      499 |        9 |
+|  791 |       nan |       nan | 1.306e+00 | 5.690e-01 | 2.869e+00 |       nan |      499 |        9 |
+|  792 |       nan |       nan | 1.284e+00 | 5.657e-01 | 2.819e+00 |       nan |      499 |        9 |
+|  793 |       nan |       nan | 1.228e+00 | 5.623e-01 | 2.866e+00 |       nan |      499 |        9 |
+|  794 |       nan |       nan | 1.295e+00 | 5.701e-01 | 2.774e+00 |       nan |      499 |        9 |
+|  795 |       nan |       nan | 1.286e+00 | 5.703e-01 | 2.794e+00 |       nan |      499 |        9 |
+|  796 |       nan |       nan | 1.297e+00 | 5.700e-01 | 2.794e+00 |       nan |      499 |        9 |
+|  797 |       nan |       nan | 1.301e+00 | 5.725e-01 | 2.824e+00 |       nan |      499 |        9 |
+|  798 |       nan |       nan | 1.274e+00 | 5.737e-01 | 2.829e+00 |       nan |      499 |        9 |
+|  799 |       nan |       nan | 1.290e+00 | 5.686e-01 | 2.841e+00 |       nan |      499 |        9 |
+|  800 |       nan |       nan | 1.294e+00 | 5.710e-01 | 2.834e+00 |       nan |      499 |        9 |
+|  801 |       nan |       nan | 1.279e+00 | 5.713e-01 | 2.848e+00 |       nan |      499 |        9 |
+|  802 |       nan |       nan | 1.301e+00 | 5.729e-01 | 2.802e+00 |       nan |      499 |        9 |
+|  803 |       nan |       nan | 1.286e+00 | 5.744e-01 | 2.828e+00 |       nan |      499 |        9 |
+|  804 |       nan |       nan | 1.295e+00 | 5.745e-01 | 2.888e+00 |       nan |      499 |        9 |
+|  805 |       nan |       nan | 1.291e+00 | 5.736e-01 | 2.861e+00 |       nan |      499 |        9 |
+|  806 |       nan |       nan | 1.353e+00 | 6.222e-01 | 2.768e+00 |       nan |      499 |        9 |
+|  807 |       nan |       nan | 1.237e+00 | 5.725e-01 | 2.258e+00 |       nan |      499 |        9 |
+|  808 |       nan |       nan | 7.530e-01 | 5.739e-01 | 2.842e+00 |       nan |      499 |        9 |
+|  809 |       nan |       nan | 1.278e+00 | 5.960e-01 | 2.509e+00 |       nan |      499 |        9 |
+|  810 |       nan |       nan | 7.537e-01 | 5.672e-01 | 1.841e+00 |       nan |      499 |        9 |
+|  811 |       nan |       nan | 7.147e-01 | 5.707e-01 | 2.644e+00 |       nan |      499 |        9 |
+|  812 |       nan |       nan | 1.186e+00 | 5.640e-01 | 2.832e+00 |       nan |      499 |        9 |
+|  813 |       nan |       nan | 9.726e-01 | 5.741e-01 | 2.712e+00 |       nan |      499 |        9 |
+|  814 |       nan |       nan | 1.214e+00 | 5.580e-01 | 2.541e+00 |       nan |      499 |        9 |
+|  815 |       nan |       nan | 5.946e-01 | 5.661e-01 | 2.815e+00 |       nan |      499 |        9 |
+|  816 |       nan |       nan | 1.256e+00 | 5.933e-01 | 2.369e+00 |       nan |      499 |        9 |
+|  817 |       nan |       nan | 1.220e+00 | 5.818e-01 | 2.291e+00 |       nan |      499 |        9 |
+|  818 |       nan |       nan | 9.762e-01 | 5.710e-01 | 2.635e+00 |       nan |      499 |        9 |
+|  819 |       nan |       nan | 1.065e+00 | 5.718e-01 | 2.062e+00 |       nan |      499 |        9 |
+|  820 |       nan |       nan | 4.620e-01 | 5.665e-01 | 1.665e+00 |       nan |      499 |        9 |
+|  821 |       nan |       nan | 6.367e-01 | 5.699e-01 | 2.227e+00 |       nan |      499 |        9 |
+|  822 |       nan |       nan | 4.297e-01 | 5.704e-01 | 2.658e+00 |       nan |      499 |        9 |
+|  823 |       nan |       nan | 1.217e+00 | 5.624e-01 | 2.338e+00 |       nan |      499 |        9 |
+|  824 |       nan |       nan | 4.072e-01 | 5.673e-01 | 2.710e+00 |       nan |      499 |        9 |
+|  825 |       nan |       nan | 1.198e+00 | 5.775e-01 | 2.856e+00 |       nan |      499 |        9 |
+|  826 |       nan |       nan | 1.389e+00 | 5.694e-01 | 3.033e+00 |       nan |      499 |        9 |
+|  827 |       nan |       nan | 1.293e+00 | 5.773e-01 | 2.936e+00 |       nan |      499 |        9 |
+|  828 |       nan |       nan | 1.270e+00 | 5.873e-01 | 3.031e+00 |       nan |      499 |        9 |
+|  829 |       nan |       nan | 1.378e+00 | 6.163e-01 | 3.097e+00 |       nan |      499 |        9 |
+|  830 |       nan |       nan | 1.408e+00 | 6.360e-01 | 3.060e+00 |       nan |      499 |        9 |
+|  831 |       nan |       nan | 1.450e+00 | 5.855e-01 | 3.154e+00 |       nan |      499 |        9 |
+|  832 |       nan |       nan | 1.494e+00 | 6.030e-01 | 3.056e+00 |       nan |      499 |        9 |
+|  833 |       nan |       nan | 1.388e+00 | 6.068e-01 | 3.225e+00 |       nan |      499 |        9 |
+|  834 |       nan |       nan | 1.403e+00 | 5.789e-01 | 3.168e+00 |       nan |      499 |        9 |
+|  835 |       nan |       nan | 1.469e+00 | 6.513e-01 | 3.176e+00 |       nan |      499 |        9 |
+|  836 |       nan |       nan | 1.448e+00 | 6.385e-01 | 3.090e+00 |       nan |      499 |        9 |
+|  837 |       nan |       nan | 1.382e+00 | 6.051e-01 | 3.159e+00 |       nan |      499 |        9 |
+|  838 |       nan |       nan | 1.440e+00 | 6.282e-01 | 3.278e+00 |       nan |      499 |        9 |
+|  839 |       nan |       nan | 1.426e+00 | 6.288e-01 | 3.237e+00 |       nan |      499 |        9 |
+|  840 |       nan |       nan | 1.494e+00 | 6.241e-01 | 3.159e+00 |       nan |      499 |        9 |
+|  841 |       nan |       nan | 1.492e+00 | 6.095e-01 | 3.162e+00 |       nan |      499 |        9 |
+|  842 |       nan |       nan | 1.385e+00 | 5.969e-01 | 3.211e+00 |       nan |      499 |        9 |
+|  843 |       nan |       nan | 1.559e+00 | 6.242e-01 | 3.213e+00 |       nan |      499 |        9 |
+|  844 |       nan |       nan | 1.480e+00 | 6.309e-01 | 3.253e+00 |       nan |      499 |        9 |
+|  845 |       nan |       nan | 1.490e+00 | 6.331e-01 | 3.215e+00 |       nan |      499 |        9 |
+|  846 |       nan |       nan | 1.489e+00 | 6.138e-01 | 3.292e+00 |       nan |      499 |        9 |
+|  847 |       nan |       nan | 1.403e+00 | 6.471e-01 | 3.176e+00 |       nan |      499 |        9 |
+|  848 |       nan |       nan | 1.414e+00 | 5.984e-01 | 3.071e+00 |       nan |      499 |        9 |
+|  849 |       nan |       nan | 1.368e+00 | 6.255e-01 | 3.067e+00 |       nan |      499 |        9 |
+|  850 |       nan |       nan | 1.435e+00 | 6.035e-01 | 3.109e+00 |       nan |      499 |        9 |
+|  851 |       nan |       nan | 1.399e+00 | 6.171e-01 | 3.143e+00 |       nan |      499 |        9 |
+|  852 |       nan |       nan | 1.374e+00 | 6.068e-01 | 3.102e+00 |       nan |      499 |        9 |
+|  853 |       nan |       nan | 1.377e+00 | 6.060e-01 | 3.068e+00 |       nan |      499 |        9 |
+|  854 |       nan |       nan | 1.382e+00 | 5.920e-01 | 3.062e+00 |       nan |      499 |        9 |
+|  855 |       nan |       nan | 1.421e+00 | 5.950e-01 | 3.164e+00 |       nan |      499 |        9 |
+|  856 |       nan |       nan | 1.421e+00 | 5.938e-01 | 3.059e+00 |       nan |      499 |        9 |
+|  857 |       nan |       nan | 1.386e+00 | 5.846e-01 | 3.056e+00 |       nan |      499 |        9 |
+|  858 |       nan |       nan | 1.358e+00 | 5.832e-01 | 3.078e+00 |       nan |      499 |        9 |
+|  859 |       nan |       nan | 1.373e+00 | 5.944e-01 | 3.056e+00 |       nan |      499 |        9 |
+|  860 |       nan |       nan | 1.381e+00 | 5.999e-01 | 3.064e+00 |       nan |      499 |        9 |
+|  861 |       nan |       nan | 1.376e+00 | 6.374e-01 | 3.067e+00 |       nan |      499 |        9 |
+|  862 |       nan |       nan | 1.370e+00 | 6.056e-01 | 3.057e+00 |       nan |      499 |        9 |
+|  863 |       nan |       nan | 1.381e+00 | 6.101e-01 | 3.091e+00 |       nan |      499 |        9 |
+|  864 |       nan |       nan | 1.383e+00 | 5.863e-01 | 3.071e+00 |       nan |      499 |        9 |
+|  865 |       nan |       nan | 1.415e+00 | 6.275e-01 | 3.089e+00 |       nan |      499 |        9 |
+|  866 |       nan |       nan | 1.389e+00 | 6.224e-01 | 3.076e+00 |       nan |      499 |        9 |
+|  867 |       nan |       nan | 1.354e+00 | 5.981e-01 | 3.072e+00 |       nan |      499 |        9 |
+|  868 |       nan |       nan | 1.386e+00 | 6.436e-01 | 3.069e+00 |       nan |      499 |        9 |
+|  869 |       nan |       nan | 1.373e+00 | 5.928e-01 | 3.037e+00 |       nan |      499 |        9 |
+|  870 |       nan |       nan | 1.376e+00 | 6.071e-01 | 3.014e+00 |       nan |      499 |        9 |
+|  871 |       nan |       nan | 1.373e+00 | 5.928e-01 | 3.078e+00 |       nan |      499 |        9 |
+|  872 |       nan |       nan | 1.415e+00 | 6.294e-01 | 3.235e+00 |       nan |      499 |        9 |
+|  873 |       nan |       nan | 1.430e+00 | 6.447e-01 | 3.310e+00 |       nan |      499 |        9 |
+|  874 |       nan |       nan | 1.442e+00 | 8.453e-01 | 3.138e+00 |       nan |      499 |        9 |
+|  875 |       nan |       nan | 1.446e+00 | 6.155e-01 | 3.107e+00 |       nan |      499 |        9 |
+|  876 |       nan |       nan | 1.553e+00 | 6.355e-01 | 3.298e+00 |       nan |      499 |        9 |
+|  877 |       nan |       nan | 1.486e+00 | 6.055e-01 | 3.245e+00 |       nan |      499 |        9 |
+|  878 |       nan |       nan | 1.400e+00 | 5.850e-01 | 3.118e+00 |       nan |      499 |        9 |
+|  879 |       nan |       nan | 1.398e+00 | 5.952e-01 | 3.043e+00 |       nan |      499 |        9 |
+|  880 |       nan |       nan | 1.384e+00 | 5.920e-01 | 3.071e+00 |       nan |      499 |        9 |
+|  881 |       nan |       nan | 1.360e+00 | 6.020e-01 | 3.189e+00 |       nan |      499 |        9 |
+|  882 |       nan |       nan | 1.382e+00 | 5.915e-01 | 3.081e+00 |       nan |      499 |        9 |
+|  883 |       nan |       nan | 1.447e+00 | 6.448e-01 | 3.255e+00 |       nan |      499 |        9 |
+|  884 |       nan |       nan | 1.386e+00 | 5.858e-01 | 3.236e+00 |       nan |      499 |        9 |
+|  885 |       nan |       nan | 1.406e+00 | 6.203e-01 | 3.700e+00 |       nan |      499 |        9 |
+|  886 |       nan |       nan | 1.429e+00 | 6.044e-01 | 3.245e+00 |       nan |      499 |        9 |
+|  887 |       nan |       nan | 1.484e+00 | 6.355e-01 | 3.077e+00 |       nan |      499 |        9 |
+|  888 |       nan |       nan | 1.387e+00 | 5.898e-01 | 3.106e+00 |       nan |      499 |        9 |
+|  889 |       nan |       nan | 1.377e+00 | 6.181e-01 | 3.138e+00 |       nan |      499 |        9 |
+|  890 |       nan |       nan | 1.394e+00 | 6.007e-01 | 3.121e+00 |       nan |      499 |        9 |
+|  891 |       nan |       nan | 1.408e+00 | 5.944e-01 | 3.393e+00 |       nan |      499 |        9 |
+|  892 |       nan |       nan | 1.579e+00 | 6.478e-01 | 3.341e+00 |       nan |      499 |        9 |
+|  893 |       nan |       nan | 1.554e+00 | 6.235e-01 | 3.333e+00 |       nan |      499 |        9 |
+|  894 |       nan |       nan | 1.431e+00 | 7.167e-01 | 3.297e+00 |       nan |      499 |        9 |
+|  895 |       nan |       nan | 1.414e+00 | 6.058e-01 | 3.136e+00 |       nan |      499 |        9 |
+|  896 |       nan |       nan | 1.383e+00 | 6.004e-01 | 3.176e+00 |       nan |      499 |        9 |
+|  897 |       nan |       nan | 1.391e+00 | 6.082e-01 | 3.050e+00 |       nan |      499 |        9 |
+|  898 |       nan |       nan | 1.383e+00 | 5.998e-01 | 3.103e+00 |       nan |      499 |        9 |
+|  899 |       nan |       nan | 1.397e+00 | 6.081e-01 | 3.052e+00 |       nan |      499 |        9 |
+|  900 |       nan |       nan | 1.385e+00 | 5.941e-01 | 3.094e+00 |       nan |      499 |        9 |
+|  901 |       nan |       nan | 1.388e+00 | 6.133e-01 | 3.081e+00 |       nan |      499 |        9 |
+|  902 |       nan |       nan | 1.382e+00 | 5.956e-01 | 3.062e+00 |       nan |      499 |        9 |
+|  903 |       nan |       nan | 1.355e+00 | 5.932e-01 | 3.048e+00 |       nan |      499 |        9 |
+|  904 |       nan |       nan | 1.373e+00 | 6.054e-01 | 3.063e+00 |       nan |      499 |        9 |
+|  905 |       nan |       nan | 1.378e+00 | 5.860e-01 | 3.043e+00 |       nan |      499 |        9 |
+|  906 |       nan |       nan | 1.379e+00 | 6.061e-01 | 3.063e+00 |       nan |      499 |        9 |
+|  907 |       nan |       nan | 1.389e+00 | 6.022e-01 | 3.060e+00 |       nan |      499 |        9 |
+|  908 |       nan |       nan | 1.360e+00 | 5.981e-01 | 3.046e+00 |       nan |      499 |        9 |
+|  909 |       nan |       nan | 1.371e+00 | 6.068e-01 | 3.024e+00 |       nan |      499 |        9 |
+|  910 |       nan |       nan | 1.355e+00 | 5.871e-01 | 3.008e+00 |       nan |      499 |        9 |
+|  911 |       nan |       nan | 1.369e+00 | 5.863e-01 | 3.085e+00 |       nan |      499 |        9 |
+|  912 |       nan |       nan | 1.377e+00 | 5.830e-01 | 3.085e+00 |       nan |      499 |        9 |
+|  913 |       nan |       nan | 1.377e+00 | 5.914e-01 | 3.041e+00 |       nan |      499 |        9 |
+|  914 |       nan |       nan | 1.366e+00 | 5.902e-01 | 3.046e+00 |       nan |      499 |        9 |
+|  915 |       nan |       nan | 1.343e+00 | 5.837e-01 | 3.105e+00 |       nan |      499 |        9 |
+|  916 |       nan |       nan | 1.354e+00 | 6.025e-01 | 2.995e+00 |       nan |      499 |        9 |
+|  917 |       nan |       nan | 1.364e+00 | 5.938e-01 | 3.038e+00 |       nan |      499 |        9 |
+|  918 |       nan |       nan | 1.337e+00 | 5.826e-01 | 2.931e+00 |       nan |      499 |        9 |
+|  919 |       nan |       nan | 1.311e+00 | 5.928e-01 | 2.895e+00 |       nan |      499 |        9 |
+|  920 |       nan |       nan | 1.300e+00 | 5.793e-01 | 2.881e+00 |       nan |      499 |        9 |
+|  921 |       nan |       nan | 1.298e+00 | 5.621e-01 | 2.849e+00 |       nan |      499 |        9 |
+|  922 |       nan |       nan | 1.276e+00 | 5.632e-01 | 2.823e+00 |       nan |      499 |        9 |
+|  923 |       nan |       nan | 1.302e+00 | 5.663e-01 | 2.823e+00 |       nan |      499 |        9 |
+|  924 |       nan |       nan | 1.293e+00 | 5.638e-01 | 2.883e+00 |       nan |      499 |        9 |
+|  925 |       nan |       nan | 1.303e+00 | 5.646e-01 | 2.830e+00 |       nan |      499 |        9 |
+|  926 |       nan |       nan | 1.275e+00 | 5.650e-01 | 2.762e+00 |       nan |      499 |        9 |
+|  927 |       nan |       nan | 1.256e+00 | 5.623e-01 | 2.818e+00 |       nan |      499 |        9 |
+|  928 |       nan |       nan | 1.300e+00 | 5.779e-01 | 2.862e+00 |       nan |      499 |        9 |
+|  929 |       nan |       nan | 1.290e+00 | 5.627e-01 | 2.766e+00 |       nan |      499 |        9 |
+|  930 |       nan |       nan | 1.229e+00 | 5.735e-01 | 2.813e+00 |       nan |      499 |        9 |
+|  931 |       nan |       nan | 1.247e+00 | 5.588e-01 | 2.873e+00 |       nan |      499 |        9 |
+|  932 |       nan |       nan | 1.298e+00 | 5.725e-01 | 2.688e+00 |       nan |      499 |        9 |
+|  933 |       nan |       nan | 1.295e+00 | 5.619e-01 | 2.887e+00 |       nan |      499 |        9 |
+|  934 |       nan |       nan | 1.303e+00 | 5.637e-01 | 2.831e+00 |       nan |      499 |        9 |
+|  935 |       nan |       nan | 1.273e+00 | 5.746e-01 | 2.879e+00 |       nan |      499 |        9 |
+|  936 |       nan |       nan | 1.304e+00 | 5.719e-01 | 2.893e+00 |       nan |      499 |        9 |
+|  937 |       nan |       nan | 1.295e+00 | 5.910e-01 | 2.883e+00 |       nan |      499 |        9 |
+|  938 |       nan |       nan | 1.291e+00 | 5.586e-01 | 2.875e+00 |       nan |      499 |        9 |
+|  939 |       nan |       nan | 1.308e+00 | 5.654e-01 | 2.880e+00 |       nan |      499 |        9 |
+|  940 |       nan |       nan | 1.306e+00 | 5.677e-01 | 2.831e+00 |       nan |      499 |        9 |
+|  941 |       nan |       nan | 1.270e+00 | 5.592e-01 | 2.878e+00 |       nan |      499 |        9 |
+|  942 |       nan |       nan | 1.306e+00 | 5.663e-01 | 2.842e+00 |       nan |      499 |        9 |
+|  943 |       nan |       nan | 1.302e+00 | 5.727e-01 | 2.864e+00 |       nan |      499 |        9 |
+|  944 |       nan |       nan | 1.331e+00 | 5.758e-01 | 2.880e+00 |       nan |      499 |        9 |
+|  945 |       nan |       nan | 1.310e+00 | 5.917e-01 | 2.837e+00 |       nan |      499 |        9 |
+|  946 |       nan |       nan | 1.284e+00 | 5.684e-01 | 2.847e+00 |       nan |      499 |        9 |
+|  947 |       nan |       nan | 1.278e+00 | 5.602e-01 | 2.821e+00 |       nan |      499 |        9 |
+|  948 |       nan |       nan | 1.280e+00 | 5.630e-01 | 3.031e+00 |       nan |      499 |        9 |
+|  949 |       nan |       nan | 1.268e+00 | 6.049e-01 | 2.920e+00 |       nan |      499 |        9 |
+|  950 |       nan |       nan | 1.386e+00 | 5.641e-01 | 3.049e+00 |       nan |      499 |        9 |
+|  951 |       nan |       nan | 1.301e+00 | 5.600e-01 | 2.960e+00 |       nan |      499 |        9 |
+|  952 |       nan |       nan | 1.340e+00 | 5.890e-01 | 3.181e+00 |       nan |      499 |        9 |
+|  953 |       nan |       nan | 1.385e+00 | 6.025e-01 | 3.019e+00 |       nan |      499 |        9 |
+|  954 |       nan |       nan | 1.345e+00 | 5.858e-01 | 3.045e+00 |       nan |      499 |        9 |
+|  955 |       nan |       nan | 1.377e+00 | 6.019e-01 | 3.082e+00 |       nan |      499 |        9 |
+|  956 |       nan |       nan | 1.379e+00 | 6.169e-01 | 3.195e+00 |       nan |      499 |        9 |
+|  957 |       nan |       nan | 1.671e+00 | 6.157e-01 | 4.065e+00 |       nan |      499 |        9 |
+|  958 |       nan |       nan | 1.629e+00 | 6.220e-01 | 3.518e+00 |       nan |      499 |        9 |
+|  959 |       nan |       nan | 1.452e+00 | 6.145e-01 | 3.184e+00 |       nan |      499 |        9 |
+|  960 |       nan |       nan | 1.445e+00 | 8.586e-01 | 3.290e+00 |       nan |      499 |        9 |
+|  961 |       nan |       nan | 1.594e+00 | 6.909e-01 | 3.451e+00 |       nan |      499 |        9 |
+|  962 |       nan |       nan | 1.485e+00 | 5.984e-01 | 3.765e+00 |       nan |      499 |        9 |
+|  963 |       nan |       nan | 1.416e+00 | 6.280e-01 | 3.166e+00 |       nan |      499 |        9 |
+|  964 |       nan |       nan | 1.399e+00 | 6.324e-01 | 4.071e+00 |       nan |      499 |        9 |
+|  965 |       nan |       nan | 1.412e+00 | 5.799e-01 | 6.747e+00 |       nan |      499 |        9 |
+|  966 |       nan |       nan | 3.639e+00 | 7.956e-01 | 7.407e+00 |       nan |      499 |        9 |
+|  967 |       nan |       nan | 3.658e+00 | 8.155e-01 | 4.673e+00 |       nan |      499 |        9 |
+|  968 |       nan |       nan | 1.664e+00 | 6.264e-01 | 3.192e+00 |       nan |      499 |        9 |
+|  969 |       nan |       nan | 1.403e+00 | 6.107e-01 | 3.156e+00 |       nan |      499 |        9 |
+|  970 |       nan |       nan | 1.385e+00 | 5.958e-01 | 3.064e+00 |       nan |      499 |        9 |
+|  971 |       nan |       nan | 1.645e+00 | 6.091e-01 | 3.073e+00 |       nan |      499 |        9 |
+|  972 |       nan |       nan | 1.382e+00 | 5.855e-01 | 3.249e+00 |       nan |      499 |        9 |
+|  973 |       nan |       nan | 1.381e+00 | 6.194e-01 | 3.179e+00 |       nan |      499 |        9 |
+|  974 |       nan |       nan | 1.394e+00 | 5.974e-01 | 3.058e+00 |       nan |      499 |        9 |
+|  975 |       nan |       nan | 1.371e+00 | 5.975e-01 | 3.065e+00 |       nan |      499 |        9 |
+|  976 |       nan |       nan | 1.432e+00 | 5.850e-01 | 5.628e+00 |       nan |      499 |        9 |
+|  977 |       nan |       nan | 2.810e+00 | 7.974e-01 | 4.942e+00 |       nan |      499 |        9 |
+|  978 |       nan |       nan | 1.439e+00 | 6.044e-01 | 3.072e+00 |       nan |      499 |        9 |
+|  979 |       nan |       nan | 2.602e+00 | 1.025e+00 | 4.800e+00 |       nan |      499 |        9 |
+|  980 |       nan |       nan | 1.488e+00 | 6.283e-01 | 3.051e+00 |       nan |      499 |        9 |
+|  981 |       nan |       nan | 1.435e+00 | 5.963e-01 | 3.028e+00 |       nan |      499 |        9 |
+|  982 |       nan |       nan | 1.374e+00 | 5.889e-01 | 3.041e+00 |       nan |      499 |        9 |
+|  983 |       nan |       nan | 1.381e+00 | 5.866e-01 | 3.042e+00 |       nan |      499 |        9 |
+|  984 |       nan |       nan | 1.343e+00 | 6.059e-01 | 3.019e+00 |       nan |      499 |        9 |
+|  985 |       nan |       nan | 1.425e+00 | 5.894e-01 | 3.151e+00 |       nan |      499 |        9 |
+|  986 |       nan |       nan | 1.343e+00 | 5.829e-01 | 3.051e+00 |       nan |      499 |        9 |
+|  987 |       nan |       nan | 1.370e+00 | 5.798e-01 | 2.996e+00 |       nan |      499 |        9 |
+|  988 |       nan |       nan | 1.332e+00 | 5.866e-01 | 2.993e+00 |       nan |      499 |        9 |
+|  989 |       nan |       nan | 1.379e+00 | 6.054e-01 | 3.060e+00 |       nan |      499 |        9 |
+|  990 |       nan |       nan | 1.400e+00 | 5.929e-01 | 3.013e+00 |       nan |      499 |        9 |
+|  991 |       nan |       nan | 1.394e+00 | 6.308e-01 | 3.111e+00 |       nan |      499 |        9 |
+|  992 |       nan |       nan | 1.432e+00 | 6.382e-01 | 3.100e+00 |       nan |      499 |        9 |
+|  993 |       nan |       nan | 1.505e+00 | 6.330e-01 | 3.129e+00 |       nan |      499 |        9 |
+|  994 |       nan |       nan | 1.377e+00 | 6.397e-01 | 3.091e+00 |       nan |      499 |        9 |
+|  995 |       nan |       nan | 1.390e+00 | 6.221e-01 | 3.097e+00 |       nan |      499 |        9 |
+|  996 |       nan |       nan | 1.406e+00 | 6.267e-01 | 3.093e+00 |       nan |      499 |        9 |
+|  997 |       nan |       nan | 1.397e+00 | 6.389e-01 | 3.062e+00 |       nan |      499 |        9 |
+|  998 |       nan |       nan | 1.389e+00 | 6.374e-01 | 3.076e+00 |       nan |      499 |        9 |
+|  999 |       nan |       nan | 1.433e+00 | 6.203e-01 | 3.139e+00 |       nan |      499 |        9 |
+------------------------------------------------------------------------------------------------------
+| Elapsed: 4143.94 seconds.                                                                          |
+------------------------------------------------------------------------------------------------------
+
+[32mdone[0m
+Computing Steady State...[31mfailed[0m
+__________________________ test_steady_state_ex_ante ___________________________
+----------------------------- Captured stdout call -----------------------------
+Computing Initial Rule... ------------------------------------------------------------------------------------------------------
+| Start Improved Time Iterations.                                                                    |
+------------------------------------------------------------------------------------------------------
+| N    | f_x       | d_x       | Time_residuals | Time_inversion | Time_search | Lambda_0  | N_invert | N_search |
+------------------------------------------------------------------------------------------------------
+|    0 | 1.819e+02 | 4.201e+00 | 7.818e-03 | 7.661e-03 | 1.775e-03 | 3.948e-01 |       19 |        0 |
+|    1 | 9.847e+01 | 9.155e+00 | 6.373e-03 | 9.908e-03 | 1.865e-03 | 5.558e-01 |       25 |        0 |
+|    2 | 4.693e+01 | 1.440e+01 | 6.839e-03 | 2.008e-02 | 2.131e-03 | 7.122e-01 |       45 |        0 |
+|    3 | 2.265e+01 | 2.390e+01 | 7.869e-03 | 3.431e-02 | 2.144e-03 | 8.313e-01 |       78 |        0 |
+|    4 | 1.220e+01 | 3.954e+01 | 7.916e-03 | 5.471e-02 | 2.146e-03 | 8.953e-01 |      126 |        0 |
+|    5 | 6.582e+00 | 5.665e+01 | 1.322e-02 | 7.319e-02 | 2.089e-03 | 9.274e-01 |      180 |        0 |
+|    6 | 3.354e+00 | 6.497e+01 | 7.948e-03 | 1.039e-01 | 2.183e-03 | 9.462e-01 |      242 |        0 |
+|    7 | 1.541e+00 | 5.968e+01 | 8.316e-03 | 1.388e-01 | 2.206e-03 | 9.607e-01 |      325 |        0 |
+|    8 | 5.731e-01 | 3.503e+01 | 7.863e-03 | 1.723e-01 | 2.022e-03 | 9.700e-01 |      406 |        0 |
+|    9 | 1.314e-01 | 1.012e+01 | 7.279e-03 | 1.836e-01 | 2.006e-03 | 9.743e-01 |      456 |        0 |
+|   10 | 1.456e-02 | 1.995e+00 | 7.589e-03 | 1.891e-01 | 2.023e-03 | 9.728e-01 |      469 |        0 |
+|   11 | 2.241e-03 | 5.057e-01 | 7.546e-03 | 1.904e-01 | 2.060e-03 | 9.663e-01 |      446 |        0 |
+|   12 | 3.051e-04 | 6.610e-02 | 7.463e-03 | 1.524e-01 | 2.333e-03 | 9.598e-01 |      357 |        0 |
+|   13 | 1.196e-05 | 1.698e-03 | 8.167e-03 | 8.956e-02 | 2.138e-03 | 9.537e-01 |      209 |        0 |
+|   14 | 2.073e-08 | 1.737e-06 | 8.264e-03 | 1.442e-02 | 2.145e-03 | 8.883e-01 |       31 |        0 |
+|   15 | 1.388e-09 | 1.582e-08 | 7.946e-03 | 6.504e-04 | 2.031e-03 | 8.908e-01 |        0 |        0 |
+------------------------------------------------------------------------------------------------------
+| Elapsed: 1.81 seconds.                                                                             |
+------------------------------------------------------------------------------------------------------
+
+[32mdone[0m
+Computing Steady State...[32mdone[0m
+_____________________________ test_with_agg_states _____________________________
+----------------------------- Captured stdout call -----------------------------
+Computing Initial Rule... ------------------------------------------------------------------------------------------------------
+| Start Improved Time Iterations.                                                                    |
+------------------------------------------------------------------------------------------------------
+| N    | f_x       | d_x       | Time_residuals | Time_inversion | Time_search | Lambda_0  | N_invert | N_search |
+------------------------------------------------------------------------------------------------------
+|    0 | 1.834e+02 | 3.974e+00 | 6.556e-03 | 6.966e-03 | 1.811e-03 | 3.646e-01 |       18 |        0 |
+|    1 | 9.513e+01 | 9.456e+00 | 6.338e-03 | 8.579e-03 | 1.723e-03 | 5.136e-01 |       24 |        0 |
+|    2 | 4.664e+01 | 1.471e+01 | 6.433e-03 | 1.188e-02 | 1.869e-03 | 6.183e-01 |       33 |        0 |
+|    3 | 2.249e+01 | 2.467e+01 | 6.993e-03 | 2.500e-02 | 2.355e-03 | 7.641e-01 |       59 |        0 |
+|    4 | 1.210e+01 | 3.994e+01 | 7.750e-03 | 4.738e-02 | 2.513e-03 | 8.785e-01 |      114 |        0 |
+|    5 | 6.524e+00 | 5.683e+01 | 7.778e-03 | 7.538e-02 | 2.153e-03 | 9.243e-01 |      184 |        0 |
+|    6 | 3.325e+00 | 6.486e+01 | 7.743e-03 | 1.099e-01 | 1.956e-03 | 9.507e-01 |      269 |        0 |
+|    7 | 1.523e+00 | 5.947e+01 | 7.306e-03 | 1.358e-01 | 1.969e-03 | 9.643e-01 |      355 |        0 |
+|    8 | 5.634e-01 | 3.457e+01 | 7.170e-03 | 1.779e-01 | 1.983e-03 | 9.738e-01 |      466 |        0 |
+|    9 | 1.285e-01 | 9.958e+00 | 7.254e-03 | 1.899e-01 | 2.084e-03 | 9.798e-01 |      499 |        0 |
+|   10 | 1.538e-02 | 2.077e+00 | 7.269e-03 | 1.941e-01 | 4.582e-03 | 9.817e-01 |      499 |        0 |
+|   11 | 2.213e-03 | 6.045e-01 | 7.735e-03 | 2.002e-01 | 2.117e-03 | 9.819e-01 |      499 |        0 |
+|   12 | 3.537e-04 | 1.223e-01 | 7.219e-03 | 1.900e-01 | 2.619e-02 | 9.825e-01 |      499 |        0 |
+|   13 | 2.660e-05 | 8.676e-03 | 7.273e-03 | 1.924e-01 | 2.059e-03 | 9.814e-01 |      499 |        0 |
+|   14 | 2.860e-07 | 7.020e-05 | 7.465e-03 | 8.744e-02 | 2.062e-03 | 9.785e-01 |      227 |        0 |
+|   15 | 1.747e-09 | 1.971e-08 | 7.365e-03 | 5.891e-04 | 1.843e-03 | 9.760e-01 |        0 |        0 |
+------------------------------------------------------------------------------------------------------
+| Elapsed: 2.04 seconds.                                                                             |
+------------------------------------------------------------------------------------------------------
+
+[32mdone[0m
+Computing Steady State...[32mdone[0m
+============================== slowest durations ===============================
+21356.17s call     dolark/tests/test_steady_state.py::test_steady_state_non_ex_ante_ha
+129.37s call     dolark/tests/test_steady_state.py::test_steady_state_ex_ante
+36.80s call     dolark/tests/test_steady_state.py::test_with_agg_states
+
+(9 durations < 0.005s hidden.  Use -vv to show these durations.)
+=========================== short test summary info ============================
+PASSED dolark/tests/test_import.py::test_import
+PASSED dolark/tests/test_steady_state.py::test_steady_state_non_ex_ante_ha
+PASSED dolark/tests/test_steady_state.py::test_steady_state_ex_ante
+PASSED dolark/tests/test_steady_state.py::test_with_agg_states
+================= 4 passed, 21 warnings in 21550.82s (5:59:10) =================

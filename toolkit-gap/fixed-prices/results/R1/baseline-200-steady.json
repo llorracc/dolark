@@ -1,0 +1,42 @@
+{
+ "route": "R1",
+ "task": "steady",
+ "cell": "baseline",
+ "rule_points": 200,
+ "population_points": 200,
+ "model_file": "baseline-200-steady.yaml",
+ "source_model_file": "baseline-rule100.yaml",
+ "seconds_import": 9.45556092262268,
+ "start": "time_iteration",
+ "seconds_starting_rule": 68.76563787460327,
+ "starting_rule_finite": true,
+ "seconds_root": 82.72336745262146,
+ "seconds_final_equilibrium": 5.35344123840332,
+ "root_success": true,
+ "root_message": "The solution converged.",
+ "root_evaluations": 12,
+ "K": 5.826654440311168,
+ "r": 0.038216924504871574,
+ "w": 1.197340916388581,
+ "residual_mean_assets_minus_K": -5.971491617157154e-11,
+ "iti_iterations": 9,
+ "iti_residual": 9.201147399551246e-09,
+ "iti_converged": true,
+ "distribution": {
+  "total_mass": 0.999999999999996,
+  "most_negative_mass": -2.76630737698732e-16,
+  "mean_assets": 5.82665444025143,
+  "gini": 0.40624609829150193,
+  "share_of_richest_1pc": 0.03923809755856522,
+  "share_choosing_i_at_or_below": {
+   "1e-12": 0.016074418264797913,
+   "1e-10": 0.016074418264797913,
+   "1e-08": 0.016074418264797913,
+   "1e-06": 0.016074418264797913
+  },
+  "mass_at_bottom_node": 0.033728895373316456,
+  "mass_at_top_node": -8.879174578971797e-16
+ },
+ "seconds_total": 170.5987732410431,
+ "peak_memory_gb": 0.3619575500488281
+}

@@ -1,0 +1,17 @@
+14:13:27 exit 0 R1 baseline-200-fixed
+14:13:34 exit 0 R1 riskiest-200-fixed
+14:14:01 exit 0 R1 riskiest-400-fixed
+14:14:08 exit 0 R1 low-risk-400-fixed
+14:14:14 exit 0 R1 baseline-400-fixed
+14:14:53 exit 0 R1 baseline-200-steady
+14:15:16 exit 0 R1 low-risk-200-fixed
+14:15:32 exit 0 R1 riskiest-200-steady
+14:15:35 exit 0 R1 riskiest-100-fixed
+14:16:17 exit 0 R1 baseline-100-steady
+14:16:32 exit 0 R1 low-risk-100-fixed
+14:16:45 exit 0 R1 riskiest-400-steady
+14:16:48 exit 0 R1 baseline-400-steady
+14:16:52 exit 0 R1 riskiest-100-steady
+14:17:07 exit 0 R1 low-risk-400-steady
+14:17:14 exit 0 R1 low-risk-200-steady
+14:17:34 exit 0 R1 low-risk-100-steady

@@ -1,0 +1,34 @@
+{
+ "route": "R1",
+ "task": "fixed",
+ "cell": "baseline",
+ "rule_points": 400,
+ "population_points": 400,
+ "model_file": "baseline-400-fixed.yaml",
+ "source_model_file": "baseline-rule100.yaml",
+ "seconds_import": 9.940250396728516,
+ "start": "time_iteration",
+ "seconds_starting_rule": 103.19242596626282,
+ "starting_rule_finite": true,
+ "seconds_equilibrium": 12.681140422821045,
+ "residual_mean_assets_minus_K": 0.3029236272678479,
+ "iti_iterations": 9,
+ "iti_residual": 9.306761583616208e-09,
+ "iti_converged": true,
+ "distribution": {
+  "total_mass": 0.9999999999999856,
+  "most_negative_mass": -8.419931998825446e-17,
+  "gini": 0.3945656772756564,
+  "share_of_richest_1pc": 0.03804930133080964,
+  "share_choosing_i_at_or_below": {
+   "1e-12": 0.007687859395966992,
+   "1e-10": 0.007687859395966992,
+   "1e-08": 0.007687859395966992,
+   "1e-06": 0.007687859395966992
+  },
+  "mass_at_bottom_node": 0.014102633856860971,
+  "mass_at_top_node": -2.5657274979540857e-16
+ },
+ "seconds_total": 131.00527620315552,
+ "peak_memory_gb": 0.534271240234375
+}
